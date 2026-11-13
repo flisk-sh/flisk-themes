@@ -39,6 +39,7 @@ h1 { font: 700 clamp(26px, 4vw, 38px)/1.1 var(--display); margin: 0; text-wrap: 
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
 .shots button { all: unset; cursor: zoom-in; display: grid; gap: 4px; min-width: 0 }
 .shots button:first-child { grid-column: 1 / -1 }
+.shots img { aspect-ratio: 16 / 10 }
 .shots img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid var(--line); display: block; background: var(--bg) }
 .shots span { font: 500 11px var(--mono); color: var(--muted) }
 .shots button:focus-visible img { outline: 2px solid var(--ink); outline-offset: 2px }
@@ -95,7 +96,7 @@ const theme = (id) => data.themes.find((t) => t.id === id);
 function side(t, letter) {
   const c = t.colors;
   const sw = [["bg", c.bg], ["surface", c.surface], ["ink", c.ink], ["line", c.line], ["accent", c.accent], ["accent 2", c.accentInk]];
-  const shots = t.sites.slice(0, 3).map((s) => `<button type="button" data-shot="${s}" aria-label="Enlarge ${esc(data.sites[s].name)}"><img loading="lazy" src="shots/${s}.jpg" alt="${esc(data.sites[s].name)} today"><span>${esc(data.sites[s].name)}</span></button>`).join("");
+  const shots = t.sites.map((s) => `<button type="button" data-shot="${s}" aria-label="Enlarge ${esc(data.sites[s].name)}"><img loading="lazy" src="shots/${s}.jpg" alt="${esc(data.sites[s].name)} today"><span>${esc(data.sites[s].name)}</span></button>`).join("");
   return `<article class="side">
     <div class="tag"><b>${letter}</b><span>${t.sites.length} site${t.sites.length > 1 ? "s" : ""}</span><span>${t.mode}</span>${t.main ? "<span>main</span>" : ""}</div>
     <h2>${esc(t.name)}</h2>
