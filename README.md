@@ -12,11 +12,12 @@ The themes here were measured from the live sites on 2026-11-14, not invented. A
 | Paper Tool | Pages, Pages publish, Citable, README Score, README Diagram, Gardener | light | system sans 850 | 10-16px | yes (6 sites) |
 | Editorial Ruled | Inference, Fleet, Host | light | Fraunces 800 / Satoshi, mono labels | 0px | |
 | Soft Satoshi | Tools, Command Comparer, Comparer template | light | Satoshi 900 | 16px, pill buttons | |
-| Ivory | Chat (Ivory look), Cilytics checks | light | Geist | 10-14px | |
+| Ivory | Chat (Ivory, Classic and Focus looks), Cilytics checks | light | Geist (Focus: Instrument Serif greeting) | 4-14px | |
+| Cool Glow | Chat (Soft glow and Voice first looks) | light | Geist | 14px | |
 | Geist Glass | Create Flisk, Demo animation | dark | Geist | 12px, pill buttons | |
 | System Native | FliskOS, Personal Demos | mixed | -apple-system | 10-14px | |
 
-build.flisk.si serves plain text and has no theme.
+build.flisk.si serves plain text and has no theme. chat.flisk.si has 5 switchable looks (cookie `chat_theme`), each listed on its own.
 
 The "main" themes are the two most common ones. Full values (colours, fonts, shape, layout, signature details) are in [themes.json](themes.json). Screenshots of every site are in [shots/](shots/).
 

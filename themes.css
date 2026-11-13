@@ -111,6 +111,28 @@
   --flisk-shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
 }
 
+[data-flisk-theme="cool-glow"] {
+  --flisk-bg: #FFFFFF;
+  --flisk-surface: #FFFFFF;
+  --flisk-raised: #F7F7FB;
+  --flisk-ink: #16163A;
+  --flisk-muted: #5E5D78;
+  --flisk-line: #E6E6F0;
+  --flisk-accent: #1E1B4B;
+  --flisk-accent-ink: #4F46E5;
+  --flisk-on-accent: #FFFFFF;
+  --flisk-hero-bg: #FFFFFF;
+  --flisk-hero-ink: #16163A;
+  --flisk-font-heading: "Geist", system-ui, sans-serif;
+  --flisk-font-body: "Geist", system-ui, sans-serif;
+  --flisk-font-mono: "Geist Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 700;
+  --flisk-radius: 14px;
+  --flisk-radius-control: 14px;
+  --flisk-radius-button: 14px;
+  --flisk-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 20px 60px rgba(0,0,0,.45);
+}
+
 [data-flisk-theme="geist-glass"] {
   --flisk-bg: #0C0B0A;
   --flisk-surface: rgba(255,255,255,0.055);

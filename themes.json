@@ -1,6 +1,6 @@
 {
   "scanned": "2026-11-14",
-  "note": "Every theme here was measured from live Flisk sites (scan/capture.mjs, raw numbers in scan/data). Order = how many sites use it today. The main themes are the most common ones.",
+  "note": "Every theme here was measured from live Flisk sites (scan/capture.mjs, raw numbers in scan/data). Order = how many sites use it today. The main themes are the most common ones. chat.flisk.si has 5 switchable looks (cookie chat_theme); each is listed as its own entry.",
   "themes": [
     {
       "id": "terminal-night",
@@ -184,10 +184,12 @@
       "id": "ivory",
       "name": "Ivory",
       "main": false,
-      "summary": "Off-white app, Geist, dark ink buttons, green kept for small status dots only. Picked for chat.flisk.si on 2026-11-13.",
+      "summary": "Off-white app, Geist, dark ink buttons, green kept for small status dots. Picked for chat.flisk.si on 2026-11-13. Chat's Classic look (green 4px buttons) and Focus look (Instrument Serif greeting, icon rail instead of a sidebar) are variants of it.",
       "favourite": "You picked it for chat on 2026-11-13: trust with serious builders.",
       "sites": [
         "chat-ivory",
+        "chat-classic",
+        "chat-focus",
         "checks"
       ],
       "mode": "light",
@@ -220,6 +222,47 @@
         "black buttons",
         "green status dots only",
         "Geist + Geist Mono"
+      ]
+    },
+    {
+      "id": "cool-glow",
+      "name": "Cool Glow",
+      "main": false,
+      "summary": "White and pale blue app, Geist, deep indigo or navy buttons, a soft colour glow behind the centre, 14px corners. Chat's Soft glow and Voice first looks.",
+      "sites": [
+        "chat-glow",
+        "chat-voice"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#FFFFFF",
+        "surface": "#FFFFFF",
+        "raised": "#F7F7FB",
+        "ink": "#16163A",
+        "muted": "#5E5D78",
+        "line": "#E6E6F0",
+        "accent": "#1E1B4B",
+        "accentInk": "#4F46E5",
+        "onAccent": "#FFFFFF"
+      },
+      "fonts": {
+        "heading": "Geist",
+        "body": "Geist",
+        "mono": "Geist Mono",
+        "headingWeight": 700
+      },
+      "shape": {
+        "radius": "14px",
+        "control": "14px",
+        "button": "14px",
+        "shadow": "glow"
+      },
+      "layout": "App shell: left sidebar, one big centred question, a rounded input with model and voice controls, starter chips below.",
+      "signature": [
+        "indigo or navy buttons",
+        "soft glow behind the input",
+        "pale blue panels",
+        "Geist"
       ]
     },
     {
@@ -384,7 +427,7 @@
       "url": "https://flisk-sh.github.io/comparer/"
     },
     "chat-ivory": {
-      "name": "Chat (Ivory look)",
+      "name": "Chat, Ivory look",
       "url": "https://chat.flisk.si/"
     },
     "checks": {
@@ -410,6 +453,22 @@
     "build": {
       "name": "Build Me an App",
       "url": "https://build.flisk.si/"
+    },
+    "chat-classic": {
+      "name": "Chat, Classic look",
+      "url": "https://chat.flisk.si/"
+    },
+    "chat-focus": {
+      "name": "Chat, Focus look",
+      "url": "https://chat.flisk.si/"
+    },
+    "chat-glow": {
+      "name": "Chat, Soft glow look",
+      "url": "https://chat.flisk.si/"
+    },
+    "chat-voice": {
+      "name": "Chat, Voice first look",
+      "url": "https://chat.flisk.si/"
     }
   }
 }

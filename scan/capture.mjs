@@ -32,6 +32,9 @@ const SITES = {
   checks: "https://flisk-sh.github.io/checks/",
   "chat-ivory": "https://chat.flisk.si/",
   "chat-classic": "https://chat.flisk.si/",
+  "chat-focus": "https://chat.flisk.si/",
+  "chat-voice": "https://chat.flisk.si/",
+  "chat-glow": "https://chat.flisk.si/",
 };
 
 const only = process.argv.slice(2);
