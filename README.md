@@ -57,3 +57,9 @@ cd scan && bun install
 bun capture.mjs            # every site
 bun capture.mjs fleet host # just these
 ```
+
+## Rollout state
+
+| Site | Uses the `--flisk-*` names? | Notes |
+|---|---|---|
+| chat.flisk.si | yes, since flisk-sh/chat#107 | Ivory, Soft glow, Focus and Voice first set all 19 names in their own `html[data-theme=...]` blocks in `src/page.js`; Classic keeps its old values. To move to `themes.css`: set `data-flisk-theme` on `<html>` (ivory/classic/focus → `ivory`, glow/voice → `cool-glow`), delete those 4 blocks, and add `themes.css` to the allowlist in `scripts/check-radius.mjs`. |
