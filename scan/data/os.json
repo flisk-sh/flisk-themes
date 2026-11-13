@@ -1,0 +1,133 @@
+{
+  "title": "FliskOS: every project and every agent in one window",
+  "pageBg": "rgb(0, 0, 0)",
+  "text": "rgb(245, 245, 245)",
+  "bodyFont": "-apple-system",
+  "headingFont": "-apple-system",
+  "headingWeight": "600",
+  "headingSize": "80px",
+  "headingText": "Every project.Every agent.One window.",
+  "fonts": [
+    [
+      "-apple-system",
+      2216
+    ],
+    [
+      "ui-monospace",
+      301
+    ]
+  ],
+  "textColors": [
+    [
+      "rgba(245, 245, 245, 0.66)",
+      1568
+    ],
+    [
+      "rgb(245, 245, 245)",
+      452
+    ],
+    [
+      "rgba(245, 245, 245, 0.46)",
+      387
+    ],
+    [
+      "rgb(255, 255, 255)",
+      59
+    ],
+    [
+      "rgb(143, 176, 255)",
+      40
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      11
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(28, 28, 30)",
+      992694
+    ],
+    [
+      "rgb(11, 11, 13)",
+      641380
+    ],
+    [
+      "rgba(0, 0, 0, 0.72)",
+      80640
+    ],
+    [
+      "rgb(20, 20, 22)",
+      54341
+    ],
+    [
+      "rgb(59, 111, 245)",
+      22254
+    ],
+    [
+      "rgb(40, 200, 64)",
+      170
+    ],
+    [
+      "rgb(255, 95, 87)",
+      121
+    ],
+    [
+      "rgb(254, 188, 46)",
+      121
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgba(255, 255, 255, 0.1)",
+      939597
+    ],
+    [
+      "rgba(255, 255, 255, 0.2)",
+      850155
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      14589
+    ]
+  ],
+  "button": {
+    "text": "Download for macOS",
+    "bg": "rgb(59, 111, 245)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "10px",
+    "font": "-apple-system",
+    "transform": "none",
+    "border": "1px solid rgba(0, 0, 0, 0)"
+  },
+  "radii": {
+    "14px": 10,
+    "0px": 6,
+    "24px": 2,
+    "18px": 2,
+    "19px": 2,
+    "10px": 6
+  },
+  "cardCount": 8,
+  "shadows": 7,
+  "hasSidebar": false,
+  "upperMonoLabels": 0,
+  "vars": {
+    "--bg": "#000",
+    "--surface": "#0b0b0d",
+    "--text": "#f5f5f5",
+    "--muted": "rgba(245, 245, 245, 0.66)",
+    "--faint": "rgba(245, 245, 245, 0.46)",
+    "--line": "rgba(255, 255, 255, 0.1)",
+    "--line-strong": "rgba(255, 255, 255, 0.2)",
+    "--accent": "#3b6ff5",
+    "--accent-text": "#8fb0ff",
+    "--sans": "-apple-system, BlinkMacSystemFont, \"Inter\", \"Segoe UI\", system-ui, sans-serif",
+    "--mono": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, monospace"
+  },
+  "themeAttr": null,
+  "url": "https://os.flisk.si/",
+  "finalUrl": "https://os.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(0, 0, 0)"
+}

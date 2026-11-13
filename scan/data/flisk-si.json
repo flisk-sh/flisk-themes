@@ -1,0 +1,100 @@
+{
+  "title": "Flisk: everything we build",
+  "pageBg": "rgb(10, 10, 14)",
+  "text": "rgb(236, 236, 241)",
+  "bodyFont": "Satoshi",
+  "headingFont": "JetBrains Mono",
+  "headingWeight": "600",
+  "headingSize": "88px",
+  "headingText": "Everything Flisk builds.",
+  "fonts": [
+    [
+      "Satoshi",
+      6055
+    ],
+    [
+      "JetBrains Mono",
+      834
+    ]
+  ],
+  "textColors": [
+    [
+      "rgba(236, 236, 241, 0.62)",
+      4834
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1115
+    ],
+    [
+      "rgba(236, 236, 241, 0.45)",
+      874
+    ],
+    [
+      "rgb(110, 231, 160)",
+      43
+    ],
+    [
+      "rgb(236, 236, 241)",
+      21
+    ],
+    [
+      "rgb(10, 10, 14)",
+      2
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgba(10, 10, 14, 0.82)",
+      84353
+    ],
+    [
+      "rgb(18, 18, 24)",
+      36840
+    ],
+    [
+      "rgb(34, 197, 94)",
+      924
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgba(255, 255, 255, 0.08)",
+      2047167
+    ],
+    [
+      "rgba(255, 255, 255, 0.14)",
+      36840
+    ],
+    [
+      "rgba(255, 255, 255, 0.18)",
+      500
+    ]
+  ],
+  "button": null,
+  "radii": {
+    "0px": 11
+  },
+  "cardCount": 10,
+  "shadows": 0,
+  "hasSidebar": false,
+  "upperMonoLabels": 4,
+  "vars": {
+    "--void": "#0a0a0e",
+    "--raised": "#121218",
+    "--text": "#ececf1",
+    "--muted": "rgba(236, 236, 241, 0.62)",
+    "--faint": "rgba(236, 236, 241, 0.45)",
+    "--hair": "rgba(255, 255, 255, 0.08)",
+    "--green": "#22c55e",
+    "--mint": "#6ee7a0",
+    "--ice": "#4dd0ff",
+    "--display": "'Satoshi', system-ui, sans-serif",
+    "--mono": "'JetBrains Mono', ui-monospace, monospace"
+  },
+  "themeAttr": null,
+  "url": "https://flisk.si/",
+  "finalUrl": "https://flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(10, 10, 14)"
+}

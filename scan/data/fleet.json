@@ -1,0 +1,139 @@
+{
+  "title": "fleet: one API for every agent pod",
+  "pageBg": "rgb(247, 245, 228)",
+  "text": "rgb(23, 23, 21)",
+  "bodyFont": "Inter Tight",
+  "headingFont": "Fraunces",
+  "headingWeight": "800",
+  "headingSize": "96px",
+  "headingText": "One key.Every agentpod.",
+  "fonts": [
+    [
+      "Inter Tight",
+      3833
+    ],
+    [
+      "JetBrains Mono",
+      1461
+    ],
+    [
+      "Fraunces",
+      189
+    ],
+    [
+      "monospace",
+      30
+    ],
+    [
+      "ui-monospace",
+      21
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(23, 23, 21)",
+      3650
+    ],
+    [
+      "rgb(107, 106, 95)",
+      1643
+    ],
+    [
+      "rgb(247, 245, 228)",
+      69
+    ],
+    [
+      "rgb(255, 255, 255)",
+      59
+    ],
+    [
+      "rgb(201, 201, 209)",
+      49
+    ],
+    [
+      "rgb(34, 197, 94)",
+      25
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(255, 254, 246)",
+      695617
+    ],
+    [
+      "rgb(10, 10, 14)",
+      81184
+    ],
+    [
+      "rgb(22, 163, 74)",
+      31154
+    ],
+    [
+      "rgb(23, 23, 21)",
+      19084
+    ],
+    [
+      "rgb(236, 235, 230)",
+      4844
+    ],
+    [
+      "rgb(34, 197, 94)",
+      1653
+    ],
+    [
+      "rgb(231, 229, 223)",
+      1292
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(23, 23, 21)",
+      769806
+    ],
+    [
+      "rgb(22, 163, 74)",
+      26141
+    ],
+    [
+      "rgb(34, 197, 94)",
+      5946
+    ],
+    [
+      "rgb(107, 106, 95)",
+      2993
+    ]
+  ],
+  "button": {
+    "text": "Copy",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "0px",
+    "font": "JetBrains Mono",
+    "transform": "uppercase",
+    "border": "1px solid rgb(23, 23, 21)"
+  },
+  "radii": {
+    "0px": 6
+  },
+  "cardCount": 5,
+  "shadows": 1,
+  "hasSidebar": false,
+  "upperMonoLabels": 76,
+  "vars": {
+    "--paper": "#f7f5e4",
+    "--card": "#fffef6",
+    "--ink": "#171715",
+    "--dim": "#6b6a5f",
+    "--green": "#16a34a",
+    "--glow": "#22c55e",
+    "--night": "#0a0a0e",
+    "--mono": "'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace",
+    "--serif": "Fraunces,'Times New Roman',serif",
+    "--sans": "'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif"
+  },
+  "themeAttr": null,
+  "url": "https://fleet.flisk.si/",
+  "finalUrl": "https://fleet.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(247, 245, 228)"
+}

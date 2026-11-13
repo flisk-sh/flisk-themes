@@ -1,0 +1,142 @@
+{
+  "title": "Flisk Inference",
+  "pageBg": "rgb(238, 236, 229)",
+  "text": "rgb(18, 18, 18)",
+  "bodyFont": "Satoshi",
+  "headingFont": "Fraunces",
+  "headingWeight": "800",
+  "headingSize": "52px",
+  "headingText": "Review every service.jsonin your pull requests.",
+  "fonts": [
+    [
+      "JetBrains Mono",
+      2603
+    ],
+    [
+      "Satoshi",
+      2117
+    ],
+    [
+      "Fraunces",
+      139
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(61, 61, 66)",
+      1855
+    ],
+    [
+      "rgb(154, 83, 0)",
+      1496
+    ],
+    [
+      "rgb(18, 18, 18)",
+      664
+    ],
+    [
+      "rgb(109, 40, 217)",
+      274
+    ],
+    [
+      "rgb(119, 119, 124)",
+      220
+    ],
+    [
+      "rgb(106, 106, 112)",
+      207
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(246, 244, 238)",
+      537849
+    ],
+    [
+      "rgb(229, 226, 217)",
+      450369
+    ],
+    [
+      "rgba(18, 18, 18, 0.82)",
+      200192
+    ],
+    [
+      "rgba(34, 197, 94, 0.1)",
+      45760
+    ],
+    [
+      "rgb(18, 18, 18)",
+      11682
+    ],
+    [
+      "rgb(34, 197, 94)",
+      10138
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgba(18, 18, 18, 0.82)",
+      830694
+    ],
+    [
+      "rgb(34, 197, 94)",
+      23203
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      7715
+    ]
+  ],
+  "button": {
+    "text": "Sign in",
+    "bg": "rgb(34, 197, 94)",
+    "color": "rgb(4, 18, 10)",
+    "radius": "0px",
+    "font": "JetBrains Mono",
+    "transform": "uppercase",
+    "border": "1px solid rgb(34, 197, 94)"
+  },
+  "radii": {
+    "0px": 27
+  },
+  "cardCount": 4,
+  "shadows": 1,
+  "hasSidebar": false,
+  "upperMonoLabels": 39,
+  "vars": {
+    "--bg": "#0b0b0d",
+    "--bg2": "#0f0f12",
+    "--panel": "#111114",
+    "--panel2": "#18181c",
+    "--ink": "#ececf1",
+    "--mut": "rgba(236,236,241,.68)",
+    "--faint": "rgba(236,236,241,.46)",
+    "--line": "rgba(255,255,255,.1)",
+    "--line2": "rgba(255,255,255,.62)",
+    "--acc": "#22c55e",
+    "--accink": "#04120a",
+    "--acctext": "#6ee7a0",
+    "--tint": "rgba(34,197,94,.12)",
+    "--blue": "#38bdf8",
+    "--amber": "#f59e0b",
+    "--red": "#f43f5e",
+    "--glow": "transparent",
+    "--shadow": "0 18px 50px rgba(0,0,0,.45)",
+    "--font": "\"Satoshi\",\"DM Sans\",system-ui,-apple-system,\"Segoe UI\",sans-serif",
+    "--mono": "\"JetBrains Mono\",ui-monospace,\"SF Mono\",Menlo,Consolas,monospace",
+    "--r": "0",
+    "--display": "\"Fraunces\",Georgia,\"Times New Roman\",serif",
+    "--hl-kw": "#6ee7a0",
+    "--hl-str": "#f5c26b",
+    "--hl-num": "#7dd3fc",
+    "--hl-attr": "#c4b5fd",
+    "--hl-fn": "#f4f4f5",
+    "--hl-com": "rgba(236,236,241,.45)",
+    "--hl-var": "#fda4af"
+  },
+  "themeAttr": "light",
+  "url": "https://inference.flisk.si/",
+  "finalUrl": "https://inference.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(238, 236, 229)"
+}

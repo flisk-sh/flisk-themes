@@ -1,0 +1,117 @@
+{
+  "title": "Gardener: grow a dependency tower from any repo",
+  "pageBg": "rgb(251, 250, 247)",
+  "text": "rgb(20, 20, 19)",
+  "bodyFont": "ui-sans-serif",
+  "headingFont": "ui-sans-serif",
+  "headingWeight": "800",
+  "headingSize": "58px",
+  "headingText": "Grow a dependency tower from any repo",
+  "fonts": [
+    [
+      "ui-sans-serif",
+      1189
+    ],
+    [
+      "ui-monospace",
+      93
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(20, 20, 19)",
+      427
+    ],
+    [
+      "rgb(176, 175, 186)",
+      424
+    ],
+    [
+      "rgb(102, 99, 92)",
+      231
+    ],
+    [
+      "rgb(244, 243, 239)",
+      74
+    ],
+    [
+      "rgb(232, 230, 225)",
+      40
+    ],
+    [
+      "rgb(31, 157, 107)",
+      38
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(7, 8, 12)",
+      287840
+    ],
+    [
+      "rgb(255, 255, 255)",
+      200000
+    ],
+    [
+      "rgba(255, 255, 255, 0.06)",
+      41908
+    ],
+    [
+      "rgb(14, 15, 18)",
+      39309
+    ],
+    [
+      "rgba(255, 255, 255, 0.05)",
+      15178
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(227, 224, 215)",
+      166725
+    ],
+    [
+      "rgb(38, 40, 51)",
+      140936
+    ],
+    [
+      "rgba(255, 255, 255, 0.14)",
+      57086
+    ],
+    [
+      "rgb(39, 42, 49)",
+      39309
+    ]
+  ],
+  "button": {
+    "text": "Grow tower",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "10px",
+    "font": "ui-sans-serif",
+    "transform": "none",
+    "border": "0px none rgb(255, 255, 255)"
+  },
+  "radii": {
+    "0px": 3,
+    "10px": 1
+  },
+  "cardCount": 2,
+  "shadows": 2,
+  "hasSidebar": false,
+  "upperMonoLabels": 2,
+  "vars": {
+    "--bg": "#fbfaf7",
+    "--fg": "#141413",
+    "--muted": "#66635c",
+    "--line": "#e3e0d7",
+    "--card": "#fff",
+    "--accent": "#1f9d6b",
+    "--mono": "ui-monospace,\"SF Mono\",Menlo,Consolas,monospace"
+  },
+  "themeAttr": null,
+  "url": "https://gardener.flisk.si/",
+  "finalUrl": "https://gardener.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(20, 20, 19)"
+}

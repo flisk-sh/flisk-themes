@@ -1,0 +1,140 @@
+{
+  "title": "Citable: Can AI answers cite your site?",
+  "pageBg": "rgb(246, 245, 241)",
+  "text": "rgb(20, 20, 19)",
+  "bodyFont": "ui-sans-serif",
+  "headingFont": "ui-sans-serif",
+  "headingWeight": "800",
+  "headingSize": "62px",
+  "headingText": "Can AI answers cite your site?",
+  "fonts": [
+    [
+      "ui-sans-serif",
+      2887
+    ],
+    [
+      "ui-monospace",
+      250
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(102, 99, 92)",
+      1432
+    ],
+    [
+      "rgb(20, 20, 19)",
+      675
+    ],
+    [
+      "rgb(176, 175, 186)",
+      396
+    ],
+    [
+      "rgb(143, 139, 130)",
+      168
+    ],
+    [
+      "rgb(127, 126, 138)",
+      100
+    ],
+    [
+      "rgb(244, 243, 239)",
+      75
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(255, 255, 255)",
+      704490
+    ],
+    [
+      "rgb(7, 8, 12)",
+      493600
+    ],
+    [
+      "rgb(14, 15, 18)",
+      49520
+    ],
+    [
+      "rgba(255, 255, 255, 0.06)",
+      29798
+    ],
+    [
+      "rgb(243, 241, 236)",
+      17072
+    ],
+    [
+      "rgba(255, 255, 255, 0.05)",
+      12605
+    ],
+    [
+      "rgb(17, 19, 26)",
+      8345
+    ],
+    [
+      "rgb(239, 237, 231)",
+      6567
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(227, 224, 215)",
+      900646
+    ],
+    [
+      "rgb(38, 40, 51)",
+      170780
+    ],
+    [
+      "rgb(39, 42, 49)",
+      49520
+    ],
+    [
+      "rgba(255, 255, 255, 0.14)",
+      42402
+    ]
+  ],
+  "button": {
+    "text": "Check",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "10px",
+    "font": "ui-sans-serif",
+    "transform": "none",
+    "border": "0px none rgb(255, 255, 255)"
+  },
+  "radii": {
+    "0px": 3,
+    "18px": 1,
+    "14px": 10,
+    "16px": 1,
+    "10px": 1
+  },
+  "cardCount": 14,
+  "shadows": 4,
+  "hasSidebar": false,
+  "upperMonoLabels": 6,
+  "vars": {
+    "--bg": "#f6f5f1",
+    "--surface": "#fff",
+    "--sunk": "#efede7",
+    "--fg": "#141413",
+    "--muted": "#66635c",
+    "--faint": "#8f8b82",
+    "--line": "#e3e0d7",
+    "--accent": "#2d4cc8",
+    "--accent-fg": "#fff",
+    "--pass": "#18794e",
+    "--warn": "#b25d00",
+    "--fail": "#c22a1f",
+    "--info": "#4a5a78",
+    "--shadow": "0 1px 2px rgba(20,20,19,.04),0 8px 24px -12px rgba(20,20,19,.12)",
+    "--mono": "ui-monospace,\"SF Mono\",Menlo,Consolas,monospace"
+  },
+  "themeAttr": null,
+  "url": "https://citable.flisk.si/",
+  "finalUrl": "https://citable.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(14, 15, 18)"
+}

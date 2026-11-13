@@ -1,0 +1,127 @@
+{
+  "title": "Cilytics · flisk-sh CI",
+  "pageBg": "rgb(250, 250, 249)",
+  "text": "rgb(20, 20, 23)",
+  "bodyFont": "Geist",
+  "headingFont": "Geist",
+  "headingWeight": "600",
+  "headingSize": "22px",
+  "headingText": "Cilytics. CI health across flisk-sh, every hour.",
+  "fonts": [
+    [
+      "Geist Mono",
+      13739
+    ],
+    [
+      "Geist",
+      7197
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(95, 95, 105)",
+      12750
+    ],
+    [
+      "rgb(20, 20, 23)",
+      7379
+    ],
+    [
+      "rgb(154, 154, 163)",
+      448
+    ],
+    [
+      "rgb(20, 137, 75)",
+      306
+    ],
+    [
+      "rgb(47, 111, 214)",
+      24
+    ],
+    [
+      "rgb(255, 255, 255)",
+      13
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(241, 241, 239)",
+      285945
+    ],
+    [
+      "rgb(20, 137, 75)",
+      148631
+    ],
+    [
+      "rgba(250, 250, 249, 0.92)",
+      80640
+    ],
+    [
+      "rgb(200, 50, 43)",
+      53732
+    ],
+    [
+      "rgb(164, 107, 0)",
+      40299
+    ],
+    [
+      "rgb(20, 20, 23)",
+      2544
+    ],
+    [
+      "rgb(154, 154, 163)",
+      1455
+    ],
+    [
+      "rgb(220, 220, 216)",
+      1280
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(220, 220, 216)",
+      1662366
+    ],
+    [
+      "rgb(20, 137, 75)",
+      53044
+    ]
+  ],
+  "button": {
+    "text": "Pass rate",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(20, 137, 75)",
+    "radius": "0px",
+    "font": "Geist",
+    "transform": "none",
+    "border": ""
+  },
+  "radii": {
+    "0px": 82
+  },
+  "cardCount": 6,
+  "shadows": 0,
+  "hasSidebar": false,
+  "upperMonoLabels": 87,
+  "vars": {
+    "--bg": "#0b0b0d",
+    "--panel": "#101013",
+    "--line": "#222228",
+    "--ink": "#ececf1",
+    "--dim": "#8a8a96",
+    "--faint": "#55555f",
+    "--green": "#3ddc84",
+    "--red": "#ff6b6b",
+    "--amber": "#ffc94d",
+    "--blue": "#6fa8ff",
+    "--hd": "rgba(11,11,13,.92)",
+    "--on-accent": "#0b0b0d",
+    "--mono": "'Geist Mono',ui-monospace,Menlo,monospace",
+    "--sans": "Geist,system-ui,-apple-system,'Segoe UI',sans-serif"
+  },
+  "themeAttr": null,
+  "url": "https://flisk-sh.github.io/checks/",
+  "finalUrl": "https://flisk-sh.github.io/checks/",
+  "status": 200,
+  "darkPageBg": "rgb(11, 11, 13)"
+}

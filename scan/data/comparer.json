@@ -1,0 +1,142 @@
+{
+  "title": "Comparer: compare the commands of tools, side by side",
+  "pageBg": "rgb(246, 246, 244)",
+  "text": "rgb(22, 22, 26)",
+  "bodyFont": "Satoshi",
+  "headingFont": "Satoshi",
+  "headingWeight": "700",
+  "headingSize": "20px",
+  "headingText": "Acme next to the usual tools",
+  "fonts": [
+    [
+      "Satoshi",
+      1221
+    ],
+    [
+      "JetBrains Mono",
+      109
+    ],
+    [
+      "Georgia",
+      72
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(21, 128, 61)",
+      530
+    ],
+    [
+      "rgb(82, 82, 91)",
+      273
+    ],
+    [
+      "rgb(22, 22, 26)",
+      265
+    ],
+    [
+      "rgb(99, 99, 107)",
+      247
+    ],
+    [
+      "rgb(4, 18, 10)",
+      72
+    ],
+    [
+      "rgb(146, 64, 14)",
+      15
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(255, 255, 255)",
+      481189
+    ],
+    [
+      "rgb(239, 239, 237)",
+      66920
+    ],
+    [
+      "rgba(34, 197, 94, 0.1)",
+      25313
+    ],
+    [
+      "rgb(34, 197, 94)",
+      22915
+    ],
+    [
+      "rgba(245, 158, 11, 0.16)",
+      144
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgba(0, 0, 0, 0.1)",
+      376934
+    ],
+    [
+      "rgba(0, 0, 0, 0.22)",
+      77725
+    ],
+    [
+      "rgb(34, 197, 94)",
+      5677
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      3217
+    ],
+    [
+      "rgb(146, 64, 14)",
+      144
+    ]
+  ],
+  "button": {
+    "text": "Acme",
+    "bg": "rgb(34, 197, 94)",
+    "color": "rgb(4, 18, 10)",
+    "radius": "999px",
+    "font": "Satoshi",
+    "transform": "none",
+    "border": "1px solid rgb(34, 197, 94)"
+  },
+  "radii": {
+    "16px": 2,
+    "999px": 6,
+    "50%": 2
+  },
+  "cardCount": 2,
+  "shadows": 20,
+  "hasSidebar": false,
+  "upperMonoLabels": 0,
+  "vars": {
+    "--bg": "#f6f6f4",
+    "--surface": "#ffffff",
+    "--surface-2": "#efefed",
+    "--code-bg": "#f1f1ef",
+    "--text": "#16161a",
+    "--muted": "#52525b",
+    "--faint": "#63636b",
+    "--line": "rgba(0, 0, 0, 0.1)",
+    "--line-strong": "rgba(0, 0, 0, 0.22)",
+    "--accent": "#22c55e",
+    "--accent-ink": "#04120a",
+    "--accent-text": "#15803d",
+    "--accent-tint": "rgba(34, 197, 94, 0.1)",
+    "--accent-line": "rgba(21, 128, 61, 0.5)",
+    "--link": "#15803d",
+    "--warn-text": "#92400e",
+    "--warn-bg": "rgba(245, 158, 11, 0.16)",
+    "--font-body": "\"Satoshi\", \"DM Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "--font-mono": "\"JetBrains Mono\", ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+    "--r-pill": "999px",
+    "--r-card": "16px",
+    "--r-code": "8px",
+    "--maxw": "110rem"
+  },
+  "themeAttr": null,
+  "url": "https://flisk-sh.github.io/comparer/",
+  "finalUrl": "https://flisk-sh.github.io/comparer/",
+  "status": 200,
+  "darkPageBg": "rgb(10, 10, 14)"
+}

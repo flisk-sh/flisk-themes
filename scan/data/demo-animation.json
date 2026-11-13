@@ -1,0 +1,118 @@
+{
+  "title": "Flisk CLI End-to-End Demo",
+  "pageBg": "rgb(7, 9, 13)",
+  "text": "rgb(246, 240, 230)",
+  "bodyFont": "Geist",
+  "headingFont": "Geist",
+  "headingWeight": "700",
+  "headingSize": "31.68px",
+  "headingText": "Curl to health check, in one take.",
+  "fonts": [
+    [
+      "ui-monospace",
+      777
+    ],
+    [
+      "Geist",
+      150
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(246, 240, 230)",
+      435
+    ],
+    [
+      "rgb(157, 245, 143)",
+      150
+    ],
+    [
+      "rgb(147, 160, 173)",
+      128
+    ],
+    [
+      "rgb(219, 231, 242)",
+      106
+    ],
+    [
+      "rgb(139, 223, 255)",
+      55
+    ],
+    [
+      "rgb(199, 213, 226)",
+      43
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgba(14, 19, 26, 0.9)",
+      800000
+    ],
+    [
+      "rgba(255, 255, 255, 0.04)",
+      117085
+    ],
+    [
+      "rgba(7, 9, 13, 0.72)",
+      98692
+    ],
+    [
+      "rgb(5, 7, 10)",
+      13893
+    ],
+    [
+      "rgba(255, 255, 255, 0.08)",
+      4504
+    ],
+    [
+      "rgb(246, 240, 230)",
+      1024
+    ],
+    [
+      "rgb(255, 107, 107)",
+      64
+    ],
+    [
+      "rgb(255, 209, 102)",
+      64
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgba(255, 255, 255, 0.13)",
+      898692
+    ],
+    [
+      "rgba(255, 255, 255, 0.1)",
+      90603
+    ],
+    [
+      "rgba(157, 245, 143, 0.38)",
+      4170
+    ]
+  ],
+  "button": null,
+  "radii": {
+    "10px": 4
+  },
+  "cardCount": 4,
+  "shadows": 4,
+  "hasSidebar": false,
+  "upperMonoLabels": 7,
+  "vars": {
+    "--bg": "#07090d",
+    "--panel": "rgba(14,19,26,.9)",
+    "--line": "rgba(255,255,255,.13)",
+    "--text": "#f6f0e6",
+    "--muted": "#93a0ad",
+    "--green": "#9df58f",
+    "--cyan": "#8bdfff",
+    "--amber": "#ffd166",
+    "--mono": "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+  },
+  "themeAttr": null,
+  "url": "https://flisk-sh.github.io/flisk-demo-animation/",
+  "finalUrl": "https://flisk-sh.github.io/flisk-demo-animation/",
+  "status": 200,
+  "darkPageBg": "rgb(7, 9, 13)"
+}

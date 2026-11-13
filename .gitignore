@@ -1,0 +1,6 @@
+node_modules/
+scan/node_modules/
+scan/prof/
+scan/shots/
+scan/contact.png
+.DS_Store

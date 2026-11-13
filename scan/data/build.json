@@ -1,0 +1,36 @@
+{
+  "title": "",
+  "pageBg": "rgb(255, 255, 255)",
+  "text": "rgb(0, 0, 0)",
+  "bodyFont": "Times",
+  "headingFont": null,
+  "headingWeight": null,
+  "headingSize": null,
+  "headingText": null,
+  "fonts": [
+    [
+      "monospace",
+      555
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      555
+    ]
+  ],
+  "bgColors": [],
+  "borderColors": [],
+  "button": null,
+  "radii": {},
+  "cardCount": 0,
+  "shadows": 0,
+  "hasSidebar": false,
+  "upperMonoLabels": 0,
+  "vars": {},
+  "themeAttr": null,
+  "url": "https://build.flisk.si/",
+  "finalUrl": "https://build.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(255, 255, 255)"
+}

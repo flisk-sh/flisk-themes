@@ -1,0 +1,133 @@
+{
+  "title": "README Score: Your README, scored out of 100, with a fix for every miss",
+  "pageBg": "rgb(251, 250, 247)",
+  "text": "rgb(20, 20, 19)",
+  "bodyFont": "ui-sans-serif",
+  "headingFont": "ui-sans-serif",
+  "headingWeight": "800",
+  "headingSize": "58px",
+  "headingText": "Your README, scored out of 100, with a fix for every miss",
+  "fonts": [
+    [
+      "ui-sans-serif",
+      1685
+    ],
+    [
+      "ui-monospace",
+      120
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(20, 20, 19)",
+      1032
+    ],
+    [
+      "rgb(176, 175, 186)",
+      363
+    ],
+    [
+      "rgb(102, 99, 92)",
+      100
+    ],
+    [
+      "rgb(244, 243, 239)",
+      76
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      57
+    ],
+    [
+      "rgb(45, 76, 200)",
+      44
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(7, 8, 12)",
+      287840
+    ],
+    [
+      "rgb(255, 255, 255)",
+      200000
+    ],
+    [
+      "rgb(17, 19, 26)",
+      175508
+    ],
+    [
+      "rgba(255, 255, 255, 0.06)",
+      41908
+    ],
+    [
+      "rgb(14, 15, 18)",
+      39309
+    ],
+    [
+      "color(srgb 0.918471 0.952706 0.937529)",
+      35632
+    ],
+    [
+      "rgba(255, 255, 255, 0.05)",
+      17184
+    ],
+    [
+      "color(srgb 0.760784 0.164706 0.121569 / 0.13)",
+      4807
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(38, 40, 51)",
+      299986
+    ],
+    [
+      "rgb(227, 224, 215)",
+      200000
+    ],
+    [
+      "rgba(255, 255, 255, 0.14)",
+      59092
+    ],
+    [
+      "rgb(39, 42, 49)",
+      39309
+    ]
+  ],
+  "button": {
+    "text": "Score it",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "10px",
+    "font": "ui-sans-serif",
+    "transform": "none",
+    "border": "0px none rgb(255, 255, 255)"
+  },
+  "radii": {
+    "10px": 6,
+    "0px": 2
+  },
+  "cardCount": 3,
+  "shadows": 3,
+  "hasSidebar": false,
+  "upperMonoLabels": 10,
+  "vars": {
+    "--bg": "#fbfaf7",
+    "--fg": "#141413",
+    "--muted": "#66635c",
+    "--line": "#e3e0d7",
+    "--card": "#fff",
+    "--sunk": "#efede7",
+    "--pass": "#18794e",
+    "--fail": "#c22a1f",
+    "--skip": "#8a857a",
+    "--accent": "#2d4cc8",
+    "--mono": "ui-monospace,\"SF Mono\",Menlo,Consolas,monospace"
+  },
+  "themeAttr": null,
+  "url": "https://readme.flisk.si/",
+  "finalUrl": "https://readme.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(20, 20, 19)"
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Flisk Chat",
+  "pageBg": "rgb(247, 246, 242)",
+  "text": "rgb(27, 27, 24)",
+  "bodyFont": "Geist",
+  "headingFont": "Geist",
+  "headingWeight": "600",
+  "headingSize": "36px",
+  "headingText": "What should we build?Just talk. Flisk builds it.Good morning",
+  "fonts": [
+    [
+      "Geist",
+      1021
+    ],
+    [
+      "Geist Mono",
+      10
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(27, 27, 24)",
+      381
+    ],
+    [
+      "rgb(107, 105, 96)",
+      352
+    ],
+    [
+      "rgb(154, 152, 142)",
+      229
+    ],
+    [
+      "rgb(59, 109, 17)",
+      38
+    ],
+    [
+      "rgb(23, 52, 4)",
+      16
+    ],
+    [
+      "rgb(255, 255, 255)",
+      8
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(255, 255, 255)",
+      295550
+    ],
+    [
+      "rgb(240, 238, 231)",
+      200000
+    ],
+    [
+      "rgb(234, 243, 222)",
+      16205
+    ],
+    [
+      "rgb(247, 246, 242)",
+      12463
+    ],
+    [
+      "rgb(47, 125, 74)",
+      12357
+    ],
+    [
+      "rgb(27, 27, 24)",
+      952
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(211, 208, 197)",
+      196525
+    ],
+    [
+      "rgb(27, 27, 24)",
+      93100
+    ],
+    [
+      "rgb(227, 224, 214)",
+      85453
+    ]
+  ],
+  "button": {
+    "text": "New chat",
+    "bg": "rgb(47, 125, 74)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "4px",
+    "font": "Geist",
+    "transform": "none",
+    "border": "0px none rgb(255, 255, 255)"
+  },
+  "radii": {
+    "0px": 6,
+    "4px": 30,
+    "50%": 1
+  },
+  "cardCount": 3,
+  "shadows": 3,
+  "hasSidebar": true,
+  "upperMonoLabels": 0,
+  "vars": {
+    "--bg": "#F7F6F2",
+    "--panel": "#fff",
+    "--side": "#F0EEE7",
+    "--line": "#E3E0D6",
+    "--line2": "#D3D0C5",
+    "--ink": "#1B1B18",
+    "--dim": "#6B6960",
+    "--soft": "#9A988E",
+    "--green": "#2F7D4A",
+    "--green-d": "#246139",
+    "--tint": "#EAF3DE",
+    "--warn": "#B54708",
+    "--red": "#B42318",
+    "--t0": "#F6D2C2",
+    "--t0i": "#712B13",
+    "--t1": "#F7E3B0",
+    "--t1i": "#633806",
+    "--t2": "#C9EDE4",
+    "--t2i": "#085041",
+    "--t3": "#F4D3E1",
+    "--t3i": "#72243E",
+    "--sans": "Geist,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif",
+    "--mono": "'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace",
+    "--radius": "4px"
+  },
+  "themeAttr": "classic",
+  "url": "https://chat.flisk.si/",
+  "finalUrl": "https://chat.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(22, 22, 20)"
+}

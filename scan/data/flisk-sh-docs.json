@@ -1,0 +1,187 @@
+{
+  "title": "Documentation - Flisk CLI",
+  "pageBg": "rgb(10, 10, 14)",
+  "text": "rgb(24, 24, 27)",
+  "bodyFont": "DM Sans",
+  "headingFont": "JetBrains Mono",
+  "headingWeight": "400",
+  "headingSize": "56px",
+  "headingText": "Documentation",
+  "fonts": [
+    [
+      "JetBrains Mono",
+      3409
+    ],
+    [
+      "Satoshi",
+      3184
+    ],
+    [
+      "Space Grotesk",
+      170
+    ],
+    [
+      "DM Sans",
+      20
+    ]
+  ],
+  "textColors": [
+    [
+      "rgba(236, 236, 241, 0.4)",
+      1885
+    ],
+    [
+      "rgba(236, 236, 241, 0.8)",
+      1556
+    ],
+    [
+      "rgba(236, 236, 241, 0.75)",
+      1015
+    ],
+    [
+      "rgb(236, 236, 241)",
+      608
+    ],
+    [
+      "rgba(236, 236, 241, 0.55)",
+      601
+    ],
+    [
+      "rgb(255, 255, 255)",
+      269
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(13, 13, 19)",
+      1452170
+    ],
+    [
+      "rgb(10, 10, 14)",
+      400000
+    ],
+    [
+      "rgba(10, 10, 14, 0.86)",
+      93600
+    ],
+    [
+      "rgb(18, 18, 24)",
+      78385
+    ],
+    [
+      "rgba(34, 197, 94, 0.12)",
+      32162
+    ],
+    [
+      "rgb(34, 197, 94)",
+      12141
+    ],
+    [
+      "rgb(110, 231, 160)",
+      3440
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgba(255, 255, 255, 0.09)",
+      600000
+    ],
+    [
+      "rgba(255, 255, 255, 0.12)",
+      562020
+    ],
+    [
+      "rgba(255, 255, 255, 0.14)",
+      197992
+    ],
+    [
+      "rgba(255, 255, 255, 0.08)",
+      142859
+    ],
+    [
+      "rgba(255, 255, 255, 0.07)",
+      85008
+    ],
+    [
+      "rgba(110, 231, 160, 0.45)",
+      68081
+    ],
+    [
+      "rgba(255, 255, 255, 0.1)",
+      39160
+    ],
+    [
+      "rgba(236, 236, 241, 0.3)",
+      4168
+    ]
+  ],
+  "button": {
+    "text": "Ask",
+    "bg": "rgb(110, 231, 160)",
+    "color": "rgb(10, 10, 14)",
+    "radius": "4px",
+    "font": "Satoshi",
+    "transform": "none",
+    "border": "0px none rgb(10, 10, 14)"
+  },
+  "radii": {
+    "0px": 8,
+    "4px": 1
+  },
+  "cardCount": 7,
+  "shadows": 5,
+  "hasSidebar": false,
+  "upperMonoLabels": 28,
+  "vars": {
+    "--color-purple": "#22C55E",
+    "--color-purple-light": "#4ADE80",
+    "--color-purple-dark": "#15803D",
+    "--color-black": "#0a0a0f",
+    "--color-white": "#fafafa",
+    "--color-gray-50": "#fafafa",
+    "--color-gray-100": "#f4f4f5",
+    "--color-gray-200": "#e4e4e7",
+    "--color-gray-300": "#d4d4d8",
+    "--color-gray-400": "#a1a1aa",
+    "--color-gray-500": "#71717a",
+    "--color-gray-600": "#52525b",
+    "--color-gray-700": "#3f3f46",
+    "--color-gray-800": "#27272a",
+    "--color-gray-900": "#18181b",
+    "--color-success": "#22c55e",
+    "--color-warning": "#f59e0b",
+    "--color-danger": "#ef4444",
+    "--color-info": "#3b82f6",
+    "--font-display": "'Space Grotesk', sans-serif",
+    "--font-body": "'DM Sans', sans-serif",
+    "--font-mono": "'JetBrains Mono', monospace",
+    "--space-1": "0.25rem",
+    "--space-2": "0.5rem",
+    "--space-3": "0.75rem",
+    "--space-4": "1rem",
+    "--space-5": "1.25rem",
+    "--space-6": "1.5rem",
+    "--space-8": "2rem",
+    "--space-10": "2.5rem",
+    "--space-12": "3rem",
+    "--space-16": "4rem",
+    "--space-20": "5rem",
+    "--space-24": "6rem",
+    "--radius": "4px",
+    "--bs-border-radius": "var(--radius)",
+    "--bs-border-radius-sm": "var(--radius)",
+    "--bs-border-radius-lg": "var(--radius)",
+    "--bs-border-radius-xl": "var(--radius)",
+    "--bs-border-radius-xxl": "var(--radius)",
+    "--bs-border-radius-pill": "var(--radius)",
+    "--shadow-sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+    "--shadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+    "--shadow-lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+    "--shadow-xl": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)"
+  },
+  "themeAttr": null,
+  "url": "https://flisk.sh/docs/",
+  "finalUrl": "https://flisk.sh/docs/",
+  "status": 200,
+  "darkPageBg": "rgb(10, 10, 14)"
+}

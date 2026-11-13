@@ -1,0 +1,87 @@
+{
+  "title": "About and FAQ · Pages",
+  "pageBg": "rgb(251, 250, 247)",
+  "text": "rgb(20, 20, 19)",
+  "bodyFont": "ui-sans-serif",
+  "headingFont": "ui-sans-serif",
+  "headingWeight": "850",
+  "headingSize": "56px",
+  "headingText": "About Pages",
+  "fonts": [
+    [
+      "ui-sans-serif",
+      2414
+    ],
+    [
+      "ui-monospace",
+      33
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(102, 98, 91)",
+      2104
+    ],
+    [
+      "rgb(20, 20, 19)",
+      234
+    ],
+    [
+      "rgb(151, 146, 138)",
+      101
+    ],
+    [
+      "rgb(45, 76, 200)",
+      8
+    ]
+  ],
+  "bgColors": [
+    [
+      "color(srgb 0.984314 0.980392 0.968627 / 0.82)",
+      93600
+    ],
+    [
+      "rgb(243, 240, 233)",
+      32012
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(231, 226, 216)",
+      232012
+    ],
+    [
+      "rgb(214, 208, 195)",
+      2740
+    ]
+  ],
+  "button": null,
+  "radii": {
+    "0px": 1
+  },
+  "cardCount": 1,
+  "shadows": 0,
+  "hasSidebar": false,
+  "upperMonoLabels": 1,
+  "vars": {
+    "--bg": "#fbfaf7",
+    "--fg": "#141413",
+    "--muted": "#66625b",
+    "--faint": "#97928a",
+    "--line": "#e7e2d8",
+    "--line2": "#d6d0c3",
+    "--card": "#fff",
+    "--soft": "#f3f0e9",
+    "--accent": "#2d4cc8",
+    "--accent2": "#5b74ff",
+    "--mark": "#ffe27a",
+    "--ink": "#141413",
+    "--onink": "#f4f2ec",
+    "--shadow": "0 1px 2px rgba(20,20,19,.06),0 12px 40px -12px rgba(20,20,19,.18)"
+  },
+  "themeAttr": null,
+  "url": "https://publish.flisk.si/",
+  "finalUrl": "https://pages.flisk.si/about",
+  "status": 200,
+  "darkPageBg": "rgb(20, 20, 19)"
+}

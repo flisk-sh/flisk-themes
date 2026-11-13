@@ -1,0 +1,415 @@
+{
+  "scanned": "2026-11-14",
+  "note": "Every theme here was measured from live Flisk sites (scan/capture.mjs, raw numbers in scan/data). Order = how many sites use it today. The main themes are the most common ones.",
+  "themes": [
+    {
+      "id": "terminal-night",
+      "name": "Terminal Night",
+      "main": true,
+      "summary": "Near-black page, monospace headlines, neon Flisk green, hairline white borders, square or 4px corners.",
+      "risk": "You said dark green on black reads like a scam to launch-team buyers (2026-11-13).",
+      "sites": [
+        "flisk-sh",
+        "flisk-sh-docs",
+        "helpdock",
+        "flisk-si",
+        "run-my-agents",
+        "roadmap"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#0A0A0E",
+        "surface": "#121218",
+        "raised": "#0D0D13",
+        "ink": "#ECECF1",
+        "muted": "rgba(236,236,241,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#22C55E",
+        "accentInk": "#6EE7A0",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Top nav, dark hero with a mono headline and an install command, terminal windows, stat rows, logo strips. No sidebar except the docs.",
+      "signature": [
+        "mono headline",
+        "terminal window",
+        "green pulse dot",
+        "white hairlines on black"
+      ]
+    },
+    {
+      "id": "paper-tool",
+      "name": "Paper Tool",
+      "main": true,
+      "summary": "Warm off-white page, heavy system-sans headlines, one dark hero panel with a gradient title, black or dark buttons, 10-16px corners.",
+      "sites": [
+        "pages",
+        "publish",
+        "citable",
+        "readme",
+        "diagram",
+        "gardener"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#FBFAF7",
+        "surface": "#FFFFFF",
+        "raised": "#F3F0E9",
+        "ink": "#141413",
+        "muted": "#66625B",
+        "line": "#E7E2D8",
+        "accent": "#141413",
+        "accentInk": "#2D4CC8",
+        "onAccent": "#F4F2EC",
+        "heroBg": "#07080C",
+        "heroInk": "#F4F3EF"
+      },
+      "fonts": {
+        "heading": "ui-sans-serif",
+        "body": "ui-sans-serif",
+        "mono": "ui-monospace",
+        "headingWeight": 850
+      },
+      "shape": {
+        "radius": "16px",
+        "control": "10px",
+        "button": "12px",
+        "shadow": "soft"
+      },
+      "layout": "Centered one-tool hero (paste a repo, press the button), sample result card under it, plain FAQ below. The tool pages put the hero on a dark panel.",
+      "signature": [
+        "one input + one button hero",
+        "gradient headline",
+        "sample result card",
+        "system fonts, no web fonts"
+      ]
+    },
+    {
+      "id": "editorial-ruled",
+      "name": "Editorial Ruled",
+      "main": false,
+      "summary": "Warm paper, Fraunces 800 serif headlines, uppercase mono labels, square corners, black hairline rules framing everything, flat green buttons.",
+      "favourite": "Your favourite: 'omg our design is best' (inference.flisk.si, 2026-11-10).",
+      "sites": [
+        "inference",
+        "fleet",
+        "host"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#EEECE5",
+        "surface": "#F6F4EE",
+        "raised": "#E5E2D9",
+        "ink": "#121212",
+        "muted": "#6B6A5F",
+        "line": "rgba(18,18,18,0.82)",
+        "accent": "#22C55E",
+        "accentInk": "#16A34A",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "Fraunces",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 800
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "0px",
+        "button": "0px",
+        "shadow": "none"
+      },
+      "layout": "Ruled grid with no gaps, a left index column (fleet), numbered sections, green hatched band, big serif numbers, mono uppercase buttons with an arrow.",
+      "signature": [
+        "Fraunces headlines",
+        "mono uppercase labels",
+        "hairline rules",
+        "hatched green band"
+      ]
+    },
+    {
+      "id": "soft-satoshi",
+      "name": "Soft Satoshi",
+      "main": false,
+      "summary": "Light grey page, Satoshi everywhere, white rounded cards, green pill buttons and chips. The light twin of Terminal Night.",
+      "sites": [
+        "tools",
+        "cmd",
+        "comparer"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#F6F6F4",
+        "surface": "#FFFFFF",
+        "raised": "#EFEFED",
+        "ink": "#16161A",
+        "muted": "#63636B",
+        "line": "rgba(0,0,0,0.09)",
+        "accent": "#22C55E",
+        "accentInk": "#15803D",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "Satoshi",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 900
+      },
+      "shape": {
+        "radius": "16px",
+        "control": "999px",
+        "button": "999px",
+        "shadow": "soft"
+      },
+      "layout": "Search-first catalogue: tabs and filter chips at the top, then a dense grid of white cards or a comparison table.",
+      "signature": [
+        "green pill buttons",
+        "filter chips",
+        "white rounded cards",
+        "dense tables"
+      ]
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "main": false,
+      "summary": "Off-white app, Geist, dark ink buttons, green kept for small status dots only. Picked for chat.flisk.si on 2026-11-13.",
+      "favourite": "You picked it for chat on 2026-11-13: trust with serious builders.",
+      "sites": [
+        "chat-ivory",
+        "checks"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#FAF9F6",
+        "surface": "#FFFFFF",
+        "raised": "#F3F2EE",
+        "ink": "#1F1E1B",
+        "muted": "#6B6963",
+        "line": "#E6E4DE",
+        "accent": "#1F1E1B",
+        "accentInk": "#14894B",
+        "onAccent": "#FFFFFF"
+      },
+      "fonts": {
+        "heading": "Geist",
+        "body": "Geist",
+        "mono": "Geist Mono",
+        "headingWeight": 700
+      },
+      "shape": {
+        "radius": "14px",
+        "control": "10px",
+        "button": "10px",
+        "shadow": "soft"
+      },
+      "layout": "App shell: left sidebar with history and lists, one centered work area, right rail for context. Checks uses the same type on a square, ruled dashboard.",
+      "signature": [
+        "left sidebar",
+        "black buttons",
+        "green status dots only",
+        "Geist + Geist Mono"
+      ]
+    },
+    {
+      "id": "geist-glass",
+      "name": "Geist Glass",
+      "main": false,
+      "summary": "Dark blue-black with soft colour glows, frosted panels, Geist, cream pill buttons, lime terminal text.",
+      "sites": [
+        "create-flisk",
+        "demo-animation"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#0C0B0A",
+        "surface": "rgba(255,255,255,0.055)",
+        "raised": "#090D12",
+        "ink": "#F6F0E6",
+        "muted": "#93A0AD",
+        "line": "rgba(255,255,255,0.10)",
+        "accent": "#F7F4EE",
+        "accentInk": "#9DF58F",
+        "onAccent": "#10100E"
+      },
+      "fonts": {
+        "heading": "Geist",
+        "body": "Geist",
+        "mono": "SFMono-Regular",
+        "headingWeight": 700
+      },
+      "shape": {
+        "radius": "12px",
+        "control": "10px",
+        "button": "999px",
+        "shadow": "glow"
+      },
+      "layout": "Floating pill nav, big left headline, a macOS-style terminal card on the right, glows behind.",
+      "signature": [
+        "colour glow",
+        "frosted panels",
+        "cream pill button",
+        "mac terminal card"
+      ]
+    },
+    {
+      "id": "system-native",
+      "name": "System Native",
+      "main": false,
+      "summary": "Borrows the host platform's look: macOS for FliskOS (black, Apple blue), X/Twitter for Personal Demos (white, X blue). -apple-system fonts.",
+      "sites": [
+        "os",
+        "demo"
+      ],
+      "mode": "mixed",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#1C1C1E",
+        "raised": "#141416",
+        "ink": "#F5F5F5",
+        "muted": "rgba(245,245,245,0.66)",
+        "line": "rgba(255,255,255,0.10)",
+        "accent": "#3B6FF5",
+        "accentInk": "#1D9BF0",
+        "onAccent": "#FFFFFF"
+      },
+      "fonts": {
+        "heading": "-apple-system",
+        "body": "-apple-system",
+        "mono": "ui-monospace",
+        "headingWeight": 600
+      },
+      "shape": {
+        "radius": "14px",
+        "control": "10px",
+        "button": "10px",
+        "shadow": "soft"
+      },
+      "layout": "Product-shot pages: one big centered headline and a screenshot of the app it imitates.",
+      "signature": [
+        "platform look-alike",
+        "blue buttons",
+        "system fonts"
+      ]
+    }
+  ],
+  "unthemed": [
+    {
+      "site": "build",
+      "why": "build.flisk.si serves plain monospace text (an MCP endpoint page)."
+    }
+  ],
+  "sites": {
+    "flisk-sh": {
+      "name": "Flisk CLI",
+      "url": "https://flisk.sh/"
+    },
+    "flisk-sh-docs": {
+      "name": "Flisk docs",
+      "url": "https://flisk.sh/docs/"
+    },
+    "helpdock": {
+      "name": "Helpdock",
+      "url": "https://helpdock.flisk.si/"
+    },
+    "flisk-si": {
+      "name": "flisk.si index",
+      "url": "https://flisk.si/"
+    },
+    "run-my-agents": {
+      "name": "Run My Agents",
+      "url": "https://run-my-agents.flisk.si/"
+    },
+    "roadmap": {
+      "name": "DevEx Roadmap",
+      "url": "https://roadmap.flisk.si/"
+    },
+    "pages": {
+      "name": "Pages",
+      "url": "https://pages.flisk.si/"
+    },
+    "publish": {
+      "name": "Pages publish",
+      "url": "https://publish.flisk.si/"
+    },
+    "citable": {
+      "name": "Citable",
+      "url": "https://citable.flisk.si/"
+    },
+    "readme": {
+      "name": "README Score",
+      "url": "https://readme.flisk.si/"
+    },
+    "diagram": {
+      "name": "README Diagram",
+      "url": "https://diagram.flisk.si/"
+    },
+    "gardener": {
+      "name": "Gardener",
+      "url": "https://gardener.flisk.si/"
+    },
+    "inference": {
+      "name": "Flisk Inference",
+      "url": "https://inference.flisk.si/"
+    },
+    "fleet": {
+      "name": "Fleet",
+      "url": "https://fleet.flisk.si/"
+    },
+    "host": {
+      "name": "Host",
+      "url": "https://host.flisk.si/"
+    },
+    "tools": {
+      "name": "Flisk Tools",
+      "url": "https://tools.flisk.si/"
+    },
+    "cmd": {
+      "name": "Command Comparer",
+      "url": "https://cmd.flisk.si/"
+    },
+    "comparer": {
+      "name": "Comparer template",
+      "url": "https://flisk-sh.github.io/comparer/"
+    },
+    "chat-ivory": {
+      "name": "Chat (Ivory look)",
+      "url": "https://chat.flisk.si/"
+    },
+    "checks": {
+      "name": "Cilytics checks",
+      "url": "https://flisk-sh.github.io/checks/"
+    },
+    "create-flisk": {
+      "name": "Create Flisk",
+      "url": "https://flisk-sh.github.io/create-flisk/"
+    },
+    "demo-animation": {
+      "name": "Demo animation",
+      "url": "https://flisk-sh.github.io/flisk-demo-animation/"
+    },
+    "os": {
+      "name": "FliskOS",
+      "url": "https://os.flisk.si/"
+    },
+    "demo": {
+      "name": "Personal Demos",
+      "url": "https://demo.flisk.si/"
+    },
+    "build": {
+      "name": "Build Me an App",
+      "url": "https://build.flisk.si/"
+    }
+  }
+}
