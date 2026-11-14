@@ -4,7 +4,7 @@
   "themes": [
     {
       "id": "terminal-night",
-      "name": "Terminal Night",
+      "name": "Hacker",
       "main": true,
       "summary": "Near-black page, monospace headlines, neon Flisk green, hairline white borders, square or 4px corners.",
       "risk": "You said dark green on black reads like a scam to launch-team buyers (2026-11-13).",
@@ -55,7 +55,7 @@
     },
     {
       "id": "paper-tool",
-      "name": "Paper Tool",
+      "name": "Workshop",
       "main": true,
       "summary": "Warm off-white page, heavy system-sans headlines, one dark hero panel with a gradient title, black or dark buttons, 10-16px corners.",
       "sites": [
@@ -106,7 +106,7 @@
     },
     {
       "id": "editorial-ruled",
-      "name": "Editorial Ruled",
+      "name": "Broadsheet",
       "main": false,
       "summary": "Warm paper, Fraunces 800 serif headlines, uppercase mono labels, square corners, black hairline rules framing everything, flat green buttons.",
       "favourite": "Your favourite: 'omg our design is best' (inference.flisk.si, 2026-11-10).",
@@ -155,9 +155,9 @@
     },
     {
       "id": "soft-satoshi",
-      "name": "Soft Satoshi",
+      "name": "Friendly",
       "main": false,
-      "summary": "Light grey page, Satoshi everywhere, white rounded cards, green pill buttons and chips. The light twin of Terminal Night.",
+      "summary": "Light grey page, Satoshi everywhere, white rounded cards, green pill buttons and chips. The light twin of Hacker.",
       "sites": [
         "tools",
         "cmd",
@@ -202,7 +202,7 @@
     },
     {
       "id": "ivory",
-      "name": "Ivory",
+      "name": "Calm",
       "main": false,
       "summary": "Off-white app, Geist, dark ink buttons, green kept for small status dots. Picked for chat.flisk.si on 2026-11-13. Chat's Classic look (green 4px buttons) and Focus look (Instrument Serif greeting, icon rail instead of a sidebar) are variants of it.",
       "favourite": "You picked it for chat on 2026-11-13: trust with serious builders.",
@@ -246,7 +246,7 @@
     },
     {
       "id": "cool-glow",
-      "name": "Cool Glow",
+      "name": "Dreamy",
       "main": false,
       "summary": "White and pale blue app, Geist, deep indigo or navy buttons, a soft colour glow behind the centre, 14px corners. Chat's Soft glow and Voice first looks.",
       "sites": [
@@ -287,7 +287,7 @@
     },
     {
       "id": "geist-glass",
-      "name": "Geist Glass",
+      "name": "Futuristic",
       "main": false,
       "summary": "Dark blue-black with soft colour glows, frosted panels, Geist, cream pill buttons, lime terminal text.",
       "sites": [
@@ -328,7 +328,7 @@
     },
     {
       "id": "system-native",
-      "name": "System Native",
+      "name": "Familiar",
       "main": false,
       "summary": "Borrows the host platform's look: macOS for FliskOS (black, Apple blue), X/Twitter for Personal Demos (white, X blue). -apple-system fonts.",
       "sites": [
@@ -368,7 +368,7 @@
     },
     {
       "id": "clean",
-      "name": "Clean",
+      "name": "Crisp",
       "main": false,
       "summary": "Cool white page, blue-leaning accents, mono headlines, hairline borders. The flisk.sh page recoloured to a clean blue-white.",
       "sites": [
@@ -407,7 +407,7 @@
     },
     {
       "id": "graphite",
-      "name": "Graphite",
+      "name": "Corporate",
       "main": false,
       "summary": "Neutral charcoal instead of black, a muted blue-grey accent and white buttons. No neon.",
       "sites": [
@@ -447,7 +447,7 @@
     },
     {
       "id": "midnight",
-      "name": "Midnight",
+      "name": "After Hours",
       "main": false,
       "summary": "Deep navy page with a cyan-blue accent, the dark look without the green.",
       "sites": [
@@ -485,7 +485,7 @@
     },
     {
       "id": "deep-mint",
-      "name": "Deep Mint",
+      "name": "Fresh",
       "main": false,
       "summary": "Dark page with a green-teal tint and a calm mint accent. Less neon than Terminal Night.",
       "sites": [
@@ -523,7 +523,7 @@
     },
     {
       "id": "graphite-green",
-      "name": "Graphite Green",
+      "name": "Stealth",
       "main": false,
       "summary": "Charcoal page that keeps a softened Flisk green. The closest dark option to Terminal Night without pure black.",
       "sites": [
@@ -561,7 +561,7 @@
     },
     {
       "id": "forest",
-      "name": "Forest",
+      "name": "Heritage",
       "main": false,
       "summary": "Dark forest-green page with a gold accent.",
       "sites": [
@@ -599,7 +599,7 @@
     },
     {
       "id": "ice",
-      "name": "Ice",
+      "name": "Arctic",
       "main": false,
       "summary": "Pale blue-white page with blue accents.",
       "sites": [
@@ -637,7 +637,7 @@
     },
     {
       "id": "launch",
-      "name": "Launch",
+      "name": "Bold",
       "main": false,
       "summary": "Layout redesign: a big centred headline in Satoshi 800 on charcoal, one install command, almost nothing else above the fold.",
       "sites": [
@@ -676,7 +676,7 @@
     },
     {
       "id": "chapters",
-      "name": "Chapters",
+      "name": "Storybook",
       "main": false,
       "summary": "Layout redesign: a light page that reads as chapters (what it is, proof, the demo, adopters), Fraunces headlines.",
       "sites": [
@@ -715,7 +715,7 @@
     },
     {
       "id": "app-shell",
-      "name": "App shell",
+      "name": "Dashboard",
       "main": false,
       "summary": "Layout redesign: a docs-style left sidebar (Overview, Run, Benchmarks, FAQ…) beside the hero, so flisk.sh feels like a product, not a landing page.",
       "sites": [
