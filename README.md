@@ -27,7 +27,9 @@ The themes here were measured from the live sites on 2026-11-14, not invented. A
 | Storybook | flisk.sh option m (layout) | light | Fraunces | 6-8px | |
 | Dashboard | flisk.sh option n (layout) | dark | JetBrains Mono / Satoshi | 4px | |
 
-flisk.sh redesign options (merged 2026-11-14): a (today) is part of Hacker, d (Soft) part of Friendly, b (Paper) part of Broadsheet, h (Sand) part of Paper Tool. Your favourites a, d and e are marked on the board. The mocks are local recolours of the live page.
+Looks are named by mood. The ids in `themes.json` and `data-flisk-theme` stay the same (Hacker = `terminal-night`, Workshop = `paper-tool`, Broadsheet = `editorial-ruled`, Friendly = `soft-satoshi`, Calm = `ivory`, Dreamy = `cool-glow`, Futuristic = `geist-glass`, Familiar = `system-native`, Crisp = `clean`, Corporate = `graphite`, After Hours = `midnight`, Fresh = `deep-mint`, Stealth = `graphite-green`, Heritage = `forest`, Arctic = `ice`, Bold = `launch`, Storybook = `chapters`, Dashboard = `app-shell`).
+
+flisk.sh redesign options (merged 2026-11-14): a (today) is part of Hacker, d (Soft) part of Friendly, b (Paper) part of Broadsheet, h (Sand) part of Workshop. Your favourites a, d and e are marked on the board. The mocks are local recolours of the live page.
 
 build.flisk.si serves plain text and has no theme. chat.flisk.si has 5 switchable looks (cookie `chat_theme`), each listed on its own.
 
