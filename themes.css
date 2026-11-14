@@ -177,3 +177,223 @@
   --flisk-shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
 }
 
+[data-flisk-theme="clean"] {
+  --flisk-bg: #fdfefe;
+  --flisk-surface: #fbfbfc;
+  --flisk-raised: #eaecf0;
+  --flisk-ink: #131416;
+  --flisk-muted: rgba(20,20,25,0.58);
+  --flisk-line: rgba(20,20,25,0.10);
+  --flisk-accent: #0c2d97;
+  --flisk-accent-ink: #0b2784;
+  --flisk-on-accent: #FFFFFF;
+  --flisk-hero-bg: #fdfefe;
+  --flisk-hero-ink: #131416;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 0px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="graphite"] {
+  --flisk-bg: #090a0b;
+  --flisk-surface: #111113;
+  --flisk-raised: #151619;
+  --flisk-ink: #ecedee;
+  --flisk-muted: rgba(255,255,255,0.55);
+  --flisk-line: rgba(255,255,255,0.09);
+  --flisk-accent: #4e7bbc;
+  --flisk-accent-ink: #97b2d8;
+  --flisk-on-accent: #04120A;
+  --flisk-hero-bg: #090a0b;
+  --flisk-hero-ink: #ecedee;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 0px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="midnight"] {
+  --flisk-bg: #06090e;
+  --flisk-surface: #0c1017;
+  --flisk-raised: #0e1320;
+  --flisk-ink: #eaecf1;
+  --flisk-muted: rgba(255,255,255,0.55);
+  --flisk-line: rgba(255,255,255,0.09);
+  --flisk-accent: #1d96ed;
+  --flisk-accent-ink: #7bc2f4;
+  --flisk-on-accent: #04120A;
+  --flisk-hero-bg: #06090e;
+  --flisk-hero-ink: #eaecf1;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 0px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="deep-mint"] {
+  --flisk-bg: #090c0b;
+  --flisk-surface: #101413;
+  --flisk-raised: #131b19;
+  --flisk-ink: #ecefee;
+  --flisk-muted: rgba(255,255,255,0.55);
+  --flisk-line: rgba(255,255,255,0.09);
+  --flisk-accent: #47c289;
+  --flisk-accent-ink: #94dbba;
+  --flisk-on-accent: #04120A;
+  --flisk-hero-bg: #090c0b;
+  --flisk-hero-ink: #ecefee;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 0px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="graphite-green"] {
+  --flisk-bg: #090a0b;
+  --flisk-surface: #111113;
+  --flisk-raised: #151619;
+  --flisk-ink: #ededee;
+  --flisk-muted: rgba(255,255,255,0.55);
+  --flisk-line: rgba(255,255,255,0.09);
+  --flisk-accent: #41c885;
+  --flisk-accent-ink: #90dfb8;
+  --flisk-on-accent: #04120A;
+  --flisk-hero-bg: #090a0b;
+  --flisk-hero-ink: #ededee;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 0px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="forest"] {
+  --flisk-bg: #070d0a;
+  --flisk-surface: #0d1612;
+  --flisk-raised: #101e17;
+  --flisk-ink: #eaf0ed;
+  --flisk-muted: rgba(255,255,255,0.55);
+  --flisk-line: rgba(255,255,255,0.09);
+  --flisk-accent: #e0a929;
+  --flisk-accent-ink: #edcd82;
+  --flisk-on-accent: #04120A;
+  --flisk-hero-bg: #070d0a;
+  --flisk-hero-ink: #eaf0ed;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 0px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="ice"] {
+  --flisk-bg: #f2f6fa;
+  --flisk-surface: #fafbfd;
+  --flisk-raised: #e5edf5;
+  --flisk-ink: #101419;
+  --flisk-muted: rgba(20,20,25,0.58);
+  --flisk-line: rgba(20,20,25,0.10);
+  --flisk-accent: #0c4d97;
+  --flisk-accent-ink: #0b4384;
+  --flisk-on-accent: #FFFFFF;
+  --flisk-hero-bg: #f2f6fa;
+  --flisk-hero-ink: #101419;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 0px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="launch"] {
+  --flisk-bg: #0a0a0b;
+  --flisk-surface: #111113;
+  --flisk-raised: #161618;
+  --flisk-ink: #ededee;
+  --flisk-muted: rgba(255,255,255,0.55);
+  --flisk-line: rgba(255,255,255,0.09);
+  --flisk-accent: #4e7bbc;
+  --flisk-accent-ink: #97b2d8;
+  --flisk-on-accent: #04120A;
+  --flisk-hero-bg: #0a0a0b;
+  --flisk-hero-ink: #ededee;
+  --flisk-font-heading: "Satoshi", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 800;
+  --flisk-radius: 12px;
+  --flisk-radius-control: 10px;
+  --flisk-radius-button: 10px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="chapters"] {
+  --flisk-bg: #f2f7f4;
+  --flisk-surface: #fbfcfb;
+  --flisk-raised: #e9f1ec;
+  --flisk-ink: #121714;
+  --flisk-muted: rgba(20,20,25,0.58);
+  --flisk-line: rgba(20,20,25,0.10);
+  --flisk-accent: #0c9746;
+  --flisk-accent-ink: #0b843d;
+  --flisk-on-accent: #FFFFFF;
+  --flisk-hero-bg: #f2f7f4;
+  --flisk-hero-ink: #121714;
+  --flisk-font-heading: "Fraunces", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 8px;
+  --flisk-radius-control: 6px;
+  --flisk-radius-button: 6px;
+  --flisk-shadow: none;
+}
+
+[data-flisk-theme="app-shell"] {
+  --flisk-bg: #09090b;
+  --flisk-surface: #101114;
+  --flisk-raised: #14151a;
+  --flisk-ink: #ececee;
+  --flisk-muted: rgba(255,255,255,0.55);
+  --flisk-line: rgba(255,255,255,0.09);
+  --flisk-accent: #3bce85;
+  --flisk-accent-ink: #8de2b8;
+  --flisk-on-accent: #04120A;
+  --flisk-hero-bg: #09090b;
+  --flisk-hero-ink: #ececee;
+  --flisk-font-heading: "JetBrains Mono", system-ui, sans-serif;
+  --flisk-font-body: "Satoshi", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 400;
+  --flisk-radius: 4px;
+  --flisk-radius-control: 4px;
+  --flisk-radius-button: 4px;
+  --flisk-shadow: none;
+}
+

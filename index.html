@@ -103,6 +103,7 @@ function side(t, letter) {
     <p>${esc(t.summary)}</p>
     ${t.risk ? `<div class="note risk">${esc(t.risk)}</div>` : ""}
     ${t.favourite ? `<div class="note fav">${esc(t.favourite)}</div>` : ""}
+    ${(t.merged||[]).map(m=>`<div class="note">${esc(m)}</div>`).join("")}
     <div class="shots">${shots}</div>
     <div class="swatches">${sw.map(([n, v]) => `<div class="sw"><i style="background:${v}"></i>${n}</div>`).join("")}</div>
     <dl class="meta">

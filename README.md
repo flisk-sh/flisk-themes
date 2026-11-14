@@ -16,6 +16,18 @@ The themes here were measured from the live sites on 2026-11-14, not invented. A
 | Cool Glow | Chat (Soft glow and Voice first looks) | light | Geist | 14px | |
 | Geist Glass | Create Flisk, Demo animation | dark | Geist | 12px, pill buttons | |
 | System Native | FliskOS, Personal Demos | mixed | -apple-system | 10-14px | |
+| Clean | flisk.sh option c | light | JetBrains Mono / Satoshi | 0-4px | |
+| Graphite | flisk.sh option e (your favourite) | dark | JetBrains Mono / Satoshi | 0-4px | |
+| Midnight | flisk.sh option f | dark | JetBrains Mono / Satoshi | 0-4px | |
+| Deep Mint | flisk.sh option g | dark | JetBrains Mono / Satoshi | 0-4px | |
+| Graphite Green | flisk.sh option i | dark | JetBrains Mono / Satoshi | 0-4px | |
+| Forest | flisk.sh option k | dark | JetBrains Mono / Satoshi | 0-4px | |
+| Ice | flisk.sh option j | light | JetBrains Mono / Satoshi | 0-4px | |
+| Launch | flisk.sh option l (layout) | dark | Satoshi 800 | 10-12px | |
+| Chapters | flisk.sh option m (layout) | light | Fraunces | 6-8px | |
+| App shell | flisk.sh option n (layout) | dark | JetBrains Mono / Satoshi | 4px | |
+
+flisk.sh redesign options (merged 2026-11-14): a (today) is part of Terminal Night, d (Soft) part of Soft Satoshi, b (Paper) part of Editorial Ruled, h (Sand) part of Paper Tool. Your favourites a, d and e are marked on the board. The mocks are local recolours of the live page.
 
 build.flisk.si serves plain text and has no theme. chat.flisk.si has 5 switchable looks (cookie `chat_theme`), each listed on its own.
 

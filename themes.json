@@ -14,7 +14,8 @@
         "helpdock",
         "flisk-si",
         "run-my-agents",
-        "roadmap"
+        "roadmap",
+        "fs-a"
       ],
       "mode": "dark",
       "colors": {
@@ -46,7 +47,11 @@
         "terminal window",
         "green pulse dot",
         "white hairlines on black"
-      ]
+      ],
+      "merged": [
+        "flisk.sh option a (today) is this look."
+      ],
+      "favourite": "Your favourite among the flisk.sh redesign options. Option a is the page as it is today."
     },
     {
       "id": "paper-tool",
@@ -59,7 +64,8 @@
         "citable",
         "readme",
         "diagram",
-        "gardener"
+        "gardener",
+        "fs-h"
       ],
       "mode": "light",
       "colors": {
@@ -93,6 +99,9 @@
         "gradient headline",
         "sample result card",
         "system fonts, no web fonts"
+      ],
+      "merged": [
+        "flisk.sh option h (Sand: warm light page) is this look with a warmer background."
       ]
     },
     {
@@ -104,7 +113,8 @@
       "sites": [
         "inference",
         "fleet",
-        "host"
+        "host",
+        "fs-b"
       ],
       "mode": "light",
       "colors": {
@@ -136,6 +146,9 @@
         "mono uppercase labels",
         "hairline rules",
         "hatched green band"
+      ],
+      "merged": [
+        "flisk.sh option b (Paper: warm cream, Fraunces headlines) is this look on a warmer page."
       ]
     },
     {
@@ -146,7 +159,8 @@
       "sites": [
         "tools",
         "cmd",
-        "comparer"
+        "comparer",
+        "fs-d"
       ],
       "mode": "light",
       "colors": {
@@ -178,7 +192,11 @@
         "filter chips",
         "white rounded cards",
         "dense tables"
-      ]
+      ],
+      "merged": [
+        "flisk.sh option d (Soft: light page, green-tinted greys) is this look."
+      ],
+      "favourite": "Your favourite among the flisk.sh redesign options. Option d."
     },
     {
       "id": "ivory",
@@ -345,6 +363,391 @@
         "blue buttons",
         "system fonts"
       ]
+    },
+    {
+      "id": "clean",
+      "name": "Clean",
+      "main": false,
+      "summary": "Cool white page, blue-leaning accents, mono headlines, hairline borders. The flisk.sh page recoloured to a clean blue-white.",
+      "sites": [
+        "fs-c"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#fdfefe",
+        "surface": "#fbfbfc",
+        "raised": "#eaecf0",
+        "ink": "#131416",
+        "muted": "rgba(20,20,25,0.58)",
+        "line": "rgba(20,20,25,0.10)",
+        "accent": "#0c2d97",
+        "accentInk": "#0b2784",
+        "onAccent": "#FFFFFF"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Same top nav and sections as flisk.sh today, on white.",
+      "signature": [
+        "white page",
+        "blue accent",
+        "mono headline"
+      ]
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "main": false,
+      "summary": "Neutral charcoal instead of black, a muted blue-grey accent and white buttons. No neon.",
+      "sites": [
+        "fs-e"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#090a0b",
+        "surface": "#111113",
+        "raised": "#151619",
+        "ink": "#ecedee",
+        "muted": "rgba(255,255,255,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#4e7bbc",
+        "accentInk": "#97b2d8",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Same sections as flisk.sh today on charcoal; white primary buttons.",
+      "signature": [
+        "charcoal page",
+        "white buttons",
+        "muted accent"
+      ],
+      "favourite": "Your favourite among the flisk.sh redesign options. Option e."
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "main": false,
+      "summary": "Deep navy page with a cyan-blue accent, the dark look without the green.",
+      "sites": [
+        "fs-f"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#06090e",
+        "surface": "#0c1017",
+        "raised": "#0e1320",
+        "ink": "#eaecf1",
+        "muted": "rgba(255,255,255,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#1d96ed",
+        "accentInk": "#7bc2f4",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Same sections as flisk.sh today on navy.",
+      "signature": [
+        "navy page",
+        "cyan accent"
+      ]
+    },
+    {
+      "id": "deep-mint",
+      "name": "Deep Mint",
+      "main": false,
+      "summary": "Dark page with a green-teal tint and a calm mint accent. Less neon than Terminal Night.",
+      "sites": [
+        "fs-g"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#090c0b",
+        "surface": "#101413",
+        "raised": "#131b19",
+        "ink": "#ecefee",
+        "muted": "rgba(255,255,255,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#47c289",
+        "accentInk": "#94dbba",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Same sections as flisk.sh today on dark teal-black.",
+      "signature": [
+        "teal-black page",
+        "mint accent"
+      ]
+    },
+    {
+      "id": "graphite-green",
+      "name": "Graphite Green",
+      "main": false,
+      "summary": "Charcoal page that keeps a softened Flisk green. The closest dark option to Terminal Night without pure black.",
+      "sites": [
+        "fs-i"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#090a0b",
+        "surface": "#111113",
+        "raised": "#151619",
+        "ink": "#ededee",
+        "muted": "rgba(255,255,255,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#41c885",
+        "accentInk": "#90dfb8",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Same sections as flisk.sh today on charcoal.",
+      "signature": [
+        "charcoal page",
+        "soft green"
+      ]
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "main": false,
+      "summary": "Dark forest-green page with a gold accent.",
+      "sites": [
+        "fs-k"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#070d0a",
+        "surface": "#0d1612",
+        "raised": "#101e17",
+        "ink": "#eaf0ed",
+        "muted": "rgba(255,255,255,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#e0a929",
+        "accentInk": "#edcd82",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Same sections as flisk.sh today on forest green with gold buttons.",
+      "signature": [
+        "forest page",
+        "gold accent"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Ice",
+      "main": false,
+      "summary": "Pale blue-white page with blue accents.",
+      "sites": [
+        "fs-j"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#f2f6fa",
+        "surface": "#fafbfd",
+        "raised": "#e5edf5",
+        "ink": "#101419",
+        "muted": "rgba(20,20,25,0.58)",
+        "line": "rgba(20,20,25,0.10)",
+        "accent": "#0c4d97",
+        "accentInk": "#0b4384",
+        "onAccent": "#FFFFFF"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "0px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Same sections as flisk.sh today on pale blue.",
+      "signature": [
+        "pale blue page",
+        "blue accent"
+      ]
+    },
+    {
+      "id": "launch",
+      "name": "Launch",
+      "main": false,
+      "summary": "Layout redesign: a big centred headline in Satoshi 800 on charcoal, one install command, almost nothing else above the fold.",
+      "sites": [
+        "fs-l"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#0a0a0b",
+        "surface": "#111113",
+        "raised": "#161618",
+        "ink": "#ededee",
+        "muted": "rgba(255,255,255,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#4e7bbc",
+        "accentInk": "#97b2d8",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "Satoshi",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 800
+      },
+      "shape": {
+        "radius": "12px",
+        "control": "10px",
+        "button": "10px",
+        "shadow": "none"
+      },
+      "layout": "Centred hero, huge Satoshi headline, one copy box, short proof row. Layout, not just colour.",
+      "signature": [
+        "centred hero",
+        "huge headline",
+        "one command"
+      ]
+    },
+    {
+      "id": "chapters",
+      "name": "Chapters",
+      "main": false,
+      "summary": "Layout redesign: a light page that reads as chapters (what it is, proof, the demo, adopters), Fraunces headlines.",
+      "sites": [
+        "fs-m"
+      ],
+      "mode": "light",
+      "colors": {
+        "bg": "#f2f7f4",
+        "surface": "#fbfcfb",
+        "raised": "#e9f1ec",
+        "ink": "#121714",
+        "muted": "rgba(20,20,25,0.58)",
+        "line": "rgba(20,20,25,0.10)",
+        "accent": "#0c9746",
+        "accentInk": "#0b843d",
+        "onAccent": "#FFFFFF"
+      },
+      "fonts": {
+        "heading": "Fraunces",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "8px",
+        "control": "6px",
+        "button": "6px",
+        "shadow": "none"
+      },
+      "layout": "Two-column hero, a proof band with numbers and adopter logos, then a product window. Layout, not just colour.",
+      "signature": [
+        "chapter sections",
+        "proof band",
+        "Fraunces headline"
+      ]
+    },
+    {
+      "id": "app-shell",
+      "name": "App shell",
+      "main": false,
+      "summary": "Layout redesign: a docs-style left sidebar (Overview, Run, Benchmarks, FAQ…) beside the hero, so flisk.sh feels like a product, not a landing page.",
+      "sites": [
+        "fs-n"
+      ],
+      "mode": "dark",
+      "colors": {
+        "bg": "#09090b",
+        "surface": "#101114",
+        "raised": "#14151a",
+        "ink": "#ececee",
+        "muted": "rgba(255,255,255,0.55)",
+        "line": "rgba(255,255,255,0.09)",
+        "accent": "#3bce85",
+        "accentInk": "#8de2b8",
+        "onAccent": "#04120A"
+      },
+      "fonts": {
+        "heading": "JetBrains Mono",
+        "body": "Satoshi",
+        "mono": "JetBrains Mono",
+        "headingWeight": 400
+      },
+      "shape": {
+        "radius": "4px",
+        "control": "4px",
+        "button": "4px",
+        "shadow": "none"
+      },
+      "layout": "Left sidebar with section links, content column, floating install box. Layout, not just colour.",
+      "signature": [
+        "left sidebar",
+        "docs-style nav"
+      ]
     }
   ],
   "unthemed": [
@@ -469,6 +872,62 @@
     "chat-voice": {
       "name": "Chat, Voice first look",
       "url": "https://chat.flisk.si/"
+    },
+    "fs-a": {
+      "name": "flisk.sh, Today (redesign option a)",
+      "url": "http://localhost:8141/live/a.html (local mock of flisk.sh)"
+    },
+    "fs-b": {
+      "name": "flisk.sh, Paper (redesign option b)",
+      "url": "http://localhost:8141/live/b.html (local mock of flisk.sh)"
+    },
+    "fs-c": {
+      "name": "flisk.sh, Clean (redesign option c)",
+      "url": "http://localhost:8141/live/c.html (local mock of flisk.sh)"
+    },
+    "fs-d": {
+      "name": "flisk.sh, Soft (redesign option d)",
+      "url": "http://localhost:8141/live/d.html (local mock of flisk.sh)"
+    },
+    "fs-e": {
+      "name": "flisk.sh, Graphite (redesign option e)",
+      "url": "http://localhost:8141/live/e.html (local mock of flisk.sh)"
+    },
+    "fs-f": {
+      "name": "flisk.sh, Midnight (redesign option f)",
+      "url": "http://localhost:8141/live/f.html (local mock of flisk.sh)"
+    },
+    "fs-g": {
+      "name": "flisk.sh, Deep Mint (redesign option g)",
+      "url": "http://localhost:8141/live/g.html (local mock of flisk.sh)"
+    },
+    "fs-h": {
+      "name": "flisk.sh, Sand (redesign option h)",
+      "url": "http://localhost:8141/live/h.html (local mock of flisk.sh)"
+    },
+    "fs-i": {
+      "name": "flisk.sh, Graphite Green (redesign option i)",
+      "url": "http://localhost:8141/live/i.html (local mock of flisk.sh)"
+    },
+    "fs-j": {
+      "name": "flisk.sh, Ice (redesign option j)",
+      "url": "http://localhost:8141/live/j.html (local mock of flisk.sh)"
+    },
+    "fs-k": {
+      "name": "flisk.sh, Forest (redesign option k)",
+      "url": "http://localhost:8141/live/k.html (local mock of flisk.sh)"
+    },
+    "fs-l": {
+      "name": "flisk.sh, Launch (redesign option l)",
+      "url": "http://localhost:8141/live/l.html (local mock of flisk.sh)"
+    },
+    "fs-m": {
+      "name": "flisk.sh, Chapters (redesign option m)",
+      "url": "http://localhost:8141/live/m.html (local mock of flisk.sh)"
+    },
+    "fs-n": {
+      "name": "flisk.sh, App shell (redesign option n)",
+      "url": "http://localhost:8141/live/n.html (local mock of flisk.sh)"
     }
   }
 }

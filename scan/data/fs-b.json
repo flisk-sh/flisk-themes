@@ -1,0 +1,196 @@
+{
+  "title": "Flisk: the local runtime your AI agent can start, check and fix",
+  "pageBg": "rgb(245, 243, 237)",
+  "text": "rgb(252, 251, 249)",
+  "bodyFont": "DM Sans",
+  "headingFont": "Fraunces",
+  "headingWeight": "400",
+  "headingSize": "56px",
+  "headingText": "The local runtime your AI agent can start, check and fix.",
+  "fonts": [
+    [
+      "Satoshi",
+      7294
+    ],
+    [
+      "JetBrains Mono",
+      6436
+    ],
+    [
+      "Fraunces",
+      394
+    ],
+    [
+      "Space Grotesk",
+      134
+    ],
+    [
+      "DM Sans",
+      20
+    ]
+  ],
+  "textColors": [
+    [
+      "rgba(14, 14, 19, 0.4)",
+      1891
+    ],
+    [
+      "rgba(14, 14, 19, 0.55)",
+      1591
+    ],
+    [
+      "rgb(22, 20, 15)",
+      1356
+    ],
+    [
+      "rgb(14, 14, 19)",
+      1283
+    ],
+    [
+      "rgba(14, 14, 19, 0.62)",
+      1064
+    ],
+    [
+      "rgba(14, 14, 19, 0.65)",
+      1053
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(236, 236, 242)",
+      2120577
+    ],
+    [
+      "rgb(251, 250, 248)",
+      1043160
+    ],
+    [
+      "rgb(22, 20, 15)",
+      621588
+    ],
+    [
+      "rgb(245, 243, 237)",
+      400000
+    ],
+    [
+      "rgb(241, 241, 245)",
+      353044
+    ],
+    [
+      "rgba(22, 20, 15, 0.027)",
+      337149
+    ],
+    [
+      "rgb(252, 251, 249)",
+      200000
+    ],
+    [
+      "rgb(8, 7, 4)",
+      200000
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgba(22, 20, 15, 0.07)",
+      4073714
+    ],
+    [
+      "rgba(22, 20, 15, 0.09)",
+      1451741
+    ],
+    [
+      "rgba(22, 20, 15, 0.12)",
+      992135
+    ],
+    [
+      "rgba(22, 20, 15, 0.1)",
+      528424
+    ],
+    [
+      "rgba(22, 20, 15, 0.08)",
+      484935
+    ],
+    [
+      "rgba(228, 224, 235, 0.16)",
+      400676
+    ],
+    [
+      "rgba(33, 136, 81, 0.38)",
+      200000
+    ],
+    [
+      "rgba(22, 20, 15, 0.14)",
+      74495
+    ]
+  ],
+  "button": {
+    "text": "Copy",
+    "bg": "rgba(22, 20, 15, 0.08)",
+    "color": "rgb(14, 14, 19)",
+    "radius": "4px",
+    "font": "Satoshi",
+    "transform": "none",
+    "border": "1px solid rgba(22, 20, 15, 0.12)"
+  },
+  "radii": {
+    "0px": 67,
+    "4px": 35,
+    "50%": 2
+  },
+  "cardCount": 41,
+  "shadows": 27,
+  "hasSidebar": false,
+  "upperMonoLabels": 41,
+  "vars": {
+    "--color-purple": "#2fbc71",
+    "--color-purple-light": "#2caa67",
+    "--color-purple-dark": "#d6f5e4",
+    "--color-black": "#f0f0f5",
+    "--color-white": "#16140f",
+    "--color-gray-50": "#16140f",
+    "--color-gray-100": "#16140f",
+    "--color-gray-200": "#1c1913",
+    "--color-gray-300": "#2d281f",
+    "--color-gray-400": "#615844",
+    "--color-gray-500": "#958868",
+    "--color-gray-600": "#b9a77d",
+    "--color-gray-700": "#c6b795",
+    "--color-gray-800": "#fdfdfc",
+    "--color-gray-900": "#fcfbf9",
+    "--color-success": "#2fbc71",
+    "--color-warning": "#d18d19",
+    "--color-danger": "#ae1d1d",
+    "--color-info": "#1753b6",
+    "--font-display": "'Space Grotesk', sans-serif",
+    "--font-body": "'DM Sans', sans-serif",
+    "--font-mono": "'JetBrains Mono', monospace",
+    "--space-1": "0.25rem",
+    "--space-2": "0.5rem",
+    "--space-3": "0.75rem",
+    "--space-4": "1rem",
+    "--space-5": "1.25rem",
+    "--space-6": "1.5rem",
+    "--space-8": "2rem",
+    "--space-10": "2.5rem",
+    "--space-12": "3rem",
+    "--space-16": "4rem",
+    "--space-20": "5rem",
+    "--space-24": "6rem",
+    "--radius": "4px",
+    "--bs-border-radius": "var(--radius)",
+    "--bs-border-radius-sm": "var(--radius)",
+    "--bs-border-radius-lg": "var(--radius)",
+    "--bs-border-radius-xl": "var(--radius)",
+    "--bs-border-radius-xxl": "var(--radius)",
+    "--bs-border-radius-pill": "var(--radius)",
+    "--shadow-sm": "0 1px 2px 0 rgba(245,243,237,0.05)",
+    "--shadow": "0 4px 6px -1px rgba(245,243,237,0.1), 0 2px 4px -2px rgba(245,243,237,0.1)",
+    "--shadow-lg": "0 10px 15px -3px rgba(245,243,237,0.1), 0 4px 6px -4px rgba(245,243,237,0.1)",
+    "--shadow-xl": "0 20px 25px -5px rgba(245,243,237,0.1), 0 8px 10px -6px rgba(245,243,237,0.1)"
+  },
+  "themeAttr": null,
+  "url": "http://localhost:8141/live/b.html",
+  "finalUrl": "http://localhost:8141/live/b.html",
+  "status": 200,
+  "darkPageBg": "rgb(245, 243, 237)"
+}
