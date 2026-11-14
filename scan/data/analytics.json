@@ -1,0 +1,103 @@
+{
+  "title": "Sign in · Flisk Analytics",
+  "pageBg": "rgb(247, 245, 228)",
+  "text": "rgb(23, 23, 21)",
+  "bodyFont": "Inter Tight",
+  "headingFont": "Fraunces",
+  "headingWeight": "800",
+  "headingSize": "54px",
+  "headingText": "Know who comes to your site.",
+  "fonts": [
+    [
+      "Inter Tight",
+      217
+    ],
+    [
+      "JetBrains Mono",
+      62
+    ],
+    [
+      "Fraunces",
+      34
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(23, 23, 21)",
+      160
+    ],
+    [
+      "rgb(107, 106, 95)",
+      125
+    ],
+    [
+      "rgb(247, 245, 228)",
+      20
+    ],
+    [
+      "rgb(22, 163, 74)",
+      6
+    ],
+    [
+      "rgb(10, 10, 14)",
+      2
+    ]
+  ],
+  "bgColors": [
+    [
+      "rgb(23, 23, 21)",
+      18240
+    ],
+    [
+      "rgb(34, 197, 94)",
+      576
+    ]
+  ],
+  "borderColors": [
+    [
+      "rgb(23, 23, 21)",
+      93090
+    ]
+  ],
+  "button": {
+    "text": "Continue with GitHub",
+    "bg": "rgb(23, 23, 21)",
+    "color": "rgb(247, 245, 228)",
+    "radius": "0px",
+    "font": "JetBrains Mono",
+    "transform": "uppercase",
+    "border": "1px solid rgb(23, 23, 21)"
+  },
+  "radii": {
+    "0px": 1
+  },
+  "cardCount": 0,
+  "shadows": 0,
+  "hasSidebar": false,
+  "upperMonoLabels": 3,
+  "vars": {
+    "--bg": "#f7f5e4",
+    "--panel": "#fffef6",
+    "--ink": "#171715",
+    "--dim": "#6b6a5f",
+    "--line": "#dcd9bf",
+    "--acc": "#171715",
+    "--up": "#16a34a",
+    "--dn": "#b42318",
+    "--barbg": "rgba(22,163,74,.13)",
+    "--icbg": "#ebe8cf",
+    "--favbg": "#171715",
+    "--favfg": "#f7f5e4",
+    "--favr": "0",
+    "--rbar": "0",
+    "--ao": ".0",
+    "--sans": "'Inter Tight',system-ui,sans-serif",
+    "--mono": "'JetBrains Mono',monospace",
+    "--serif": "Fraunces,serif"
+  },
+  "themeAttr": null,
+  "url": "https://analytics.flisk.si/",
+  "finalUrl": "https://analytics.flisk.si/",
+  "status": 200,
+  "darkPageBg": "rgb(247, 245, 228)"
+}

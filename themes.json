@@ -114,7 +114,8 @@
         "inference",
         "fleet",
         "host",
-        "fs-b"
+        "fs-b",
+        "analytics"
       ],
       "mode": "light",
       "colors": {
@@ -148,7 +149,8 @@
         "hatched green band"
       ],
       "merged": [
-        "flisk.sh option b (Paper: warm cream, Fraunces headlines) is this look on a warmer page."
+        "flisk.sh option b (Paper: warm cream, Fraunces headlines) is this look on a warmer page.",
+        "analytics.flisk.si (sign-in page only, the dashboard needs a login) uses this look: cream #F7F5E4, Fraunces 800, square uppercase mono buttons."
       ]
     },
     {
@@ -928,6 +930,10 @@
     "fs-n": {
       "name": "flisk.sh, App shell (redesign option n)",
       "url": "http://localhost:8141/live/n.html (local mock of flisk.sh)"
+    },
+    "analytics": {
+      "name": "Flisk Analytics (sign-in page)",
+      "url": "https://analytics.flisk.si/"
     }
   }
 }

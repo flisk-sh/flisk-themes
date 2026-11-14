@@ -4,6 +4,7 @@ import puppeteer from "puppeteer-core";
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const SITES = {
+  analytics: "https://analytics.flisk.si/",
   "flisk-si": "https://flisk.si/",
   "flisk-sh": "https://flisk.sh/",
   "flisk-sh-docs": "https://flisk.sh/docs/",
