@@ -1,4 +1,10 @@
 {
-  "current": null,
-  "log": []
+  "current": "graphite",
+  "log": [
+    {
+      "date": "2026-11-14",
+      "winner": "graphite",
+      "note": "Picked in chat. flisk.sh keeps today's layout (colours and fonts only)."
+    }
+  ]
 }
