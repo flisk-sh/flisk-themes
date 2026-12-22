@@ -1,10 +1,16 @@
 {
   "current": "graphite",
+  "typeface": "Flisk Sans",
   "log": [
     {
       "date": "2026-11-14",
       "winner": "graphite",
       "note": "Picked in chat. flisk.sh keeps today's layout (colours and fonts only)."
+    },
+    {
+      "date": "2026-12-23",
+      "typeface": "Flisk Sans",
+      "note": "One font for headings and text on every site. See docs/adr/0001."
     }
   ]
 }

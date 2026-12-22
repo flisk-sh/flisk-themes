@@ -35,6 +35,12 @@ build.flisk.si serves plain text and has no theme. chat.flisk.si has 5 switchabl
 
 The "main" themes are the two most common ones. Full values (colours, fonts, shape, layout, signature details) are in [themes.json](themes.json). Screenshots of every site are in [shots/](shots/).
 
+## The typeface
+
+Every site uses **Flisk Sans** for headings and text, and JetBrains Mono for code ([ADR 0001](docs/adr/0001-flisk-sans-is-the-one-typeface.md)). The fonts in the table above are what the sites used when they were measured.
+
+Flisk Sans is based on [Akt](https://github.com/dimgrenev/akt), under the SIL Open Font License 1.1. The files, the licence and the build script are in [fonts/flisk-sans/](fonts/flisk-sans/). To use it, copy that folder without `build.py` and link `flisk-sans.css`.
+
 ## Files
 
 - `themes.json`: the source of truth. Edit this, never `themes.css`.
