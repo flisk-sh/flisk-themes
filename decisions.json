@@ -10,7 +10,9 @@
     {
       "date": "2026-12-23",
       "typeface": "Flisk Sans",
-      "note": "One font for headings and text on every site. See docs/adr/0001."
+      "note": "One font for headings and text on every site. Headlines at 450, spacing -0.016em. See docs/adr/0001."
     }
-  ]
+  ],
+  "headingWeight": 450,
+  "headingTracking": "-0.016em"
 }

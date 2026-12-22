@@ -19,7 +19,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -42,7 +43,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -64,7 +66,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: ui-monospace, monospace;
-  --flisk-heading-weight: 850;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 16px;
   --flisk-radius-control: 10px;
   --flisk-radius-button: 12px;
@@ -86,7 +89,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 800;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 0px;
   --flisk-radius-button: 0px;
@@ -108,7 +112,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 900;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 16px;
   --flisk-radius-control: 999px;
   --flisk-radius-button: 999px;
@@ -130,7 +135,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "Geist Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 700;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 14px;
   --flisk-radius-control: 10px;
   --flisk-radius-button: 10px;
@@ -152,7 +158,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "Geist Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 700;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 14px;
   --flisk-radius-control: 14px;
   --flisk-radius-button: 14px;
@@ -174,7 +181,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "SFMono-Regular", ui-monospace, monospace;
-  --flisk-heading-weight: 700;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 12px;
   --flisk-radius-control: 10px;
   --flisk-radius-button: 999px;
@@ -196,7 +204,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: ui-monospace, monospace;
-  --flisk-heading-weight: 600;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 14px;
   --flisk-radius-control: 10px;
   --flisk-radius-button: 10px;
@@ -218,7 +227,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -240,7 +250,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -262,7 +273,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -284,7 +296,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -306,7 +319,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -328,7 +342,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -350,7 +365,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 0px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;
@@ -372,7 +388,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 800;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 12px;
   --flisk-radius-control: 10px;
   --flisk-radius-button: 10px;
@@ -394,7 +411,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 8px;
   --flisk-radius-control: 6px;
   --flisk-radius-button: 6px;
@@ -416,7 +434,8 @@
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --flisk-heading-weight: 400;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
   --flisk-radius: 4px;
   --flisk-radius-control: 4px;
   --flisk-radius-button: 4px;

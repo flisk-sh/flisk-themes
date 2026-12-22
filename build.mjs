@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
 const { themes } = JSON.parse(readFileSync(new URL("./themes.json", import.meta.url)));
-const { current: decided = null, typeface = null } = existsSync(new URL("./decisions.json", import.meta.url))
+const { current: decided = null, typeface = null, headingWeight = null, headingTracking = "normal" } = existsSync(new URL("./decisions.json", import.meta.url))
   ? JSON.parse(readFileSync(new URL("./decisions.json", import.meta.url)))
   : {};
 
@@ -20,7 +20,7 @@ const vars = (t) => {
     ["accent", c.accent], ["accent-ink", c.accentInk], ["on-accent", c.onAccent],
     ["hero-bg", c.heroBg || c.bg], ["hero-ink", c.heroInk || c.ink],
     ["font-heading", stack(typeface || t.fonts.heading)], ["font-body", stack(typeface || t.fonts.body)], ["font-mono", mono(t.fonts.mono)],
-    ["heading-weight", t.fonts.headingWeight],
+    ["heading-weight", headingWeight || t.fonts.headingWeight], ["heading-tracking", headingTracking],
     ["radius", t.shape.radius], ["radius-control", t.shape.control], ["radius-button", t.shape.button],
     ["shadow", shadow[t.shape.shadow] || "none"],
   ].map(([k, v]) => `  --flisk-${k}: ${v};`).join("\n");
