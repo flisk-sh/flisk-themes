@@ -15,7 +15,7 @@ The owner named the details that matter: the ends of the S are cut flat, the t i
 1. **Flisk Sans** is the typeface for headings and text on every Flisk site. JetBrains Mono stays for code.
 2. Flisk Sans is Akt with two changes, both made by `fonts/flisk-sans/build.py`: the name, and the weight scale. `font-weight: 400` draws Akt's light 300, because the light cut is the one that looks right. The outlines are Akt's.
 3. Headlines use `font-weight: 450` and `letter-spacing: -0.016em`. Text stays at 400 with normal spacing. Measured on the owner's "Software Factories" screenshot, the strokes are 13.6% of the capital height; Flisk Sans draws 11.9% at 400, 13.2% at 450 and 15.1% at 500. Buttons and labels keep the weight they have.
-4. Fonts are stored in this repo, in `fonts/`. A site carries a copy, because this repo is private and a page should not depend on another host. The copy is made by a GEL org job and checked, never pasted by hand.
+4. Fonts are stored in this repo, in `fonts/`. A site carries a copy, because a page should not depend on another host. This repo is public since 2026-12-23, so the copy needs no special access. The copy is made by a GEL org job and checked, never pasted by hand.
 5. Flisk Sans stays under the SIL Open Font License 1.1. `OFL.txt` travels with every copy. We say "based on Akt" and do not claim to have drawn it.
 
 ## Alternatives
