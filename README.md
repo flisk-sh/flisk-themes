@@ -39,7 +39,7 @@ The "main" themes are the two most common ones. Full values (colours, fonts, sha
 
 Every site uses **Flisk Sans** for headings and text, and JetBrains Mono for code. Headlines use `font-weight: 450; letter-spacing: -0.016em` ([ADR 0001](docs/adr/0001-flisk-sans-is-the-one-typeface.md)). The fonts in the table above are what the sites used when they were measured.
 
-Flisk Sans is based on [Akt](https://github.com/dimgrenev/akt), under the SIL Open Font License 1.1. The files, the licence and the build script are in [fonts/flisk-sans/](fonts/flisk-sans/). To use it, copy that folder without `build.py` and link `flisk-sans.css`.
+Flisk Sans is based on [Akt](https://github.com/dimgrenev/akt), under the SIL Open Font License 1.1. The files, the licence and the build script are in [fonts/flisk-sans/](fonts/flisk-sans/). Nothing is copied into a site. Link `<link rel="stylesheet" href="https://flisk.si/assets/fonts/flisk-sans.css?v=1">` (one stylesheet whose `@font-face` rules load each file from this repo on GitHub at a pinned commit), allow `style-src https://flisk.si` and `font-src https://raw.githubusercontent.com` in the site's CSP, and say on the privacy page that the typeface loads from GitHub, which receives the visitor's IP address.
 
 ## Files
 
