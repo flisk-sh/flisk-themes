@@ -2,6 +2,8 @@
 
   uv run --with fonttools==4.60.1 --with brotli==1.1.0 fonts/flisk-sans/build.py Akt.ttf
 
+Then run build_code.py, which adds the code face and the missing signs to flisk-sans.css.
+
 Flisk Sans keeps every Akt outline. Two things change: the name, and which
 drawing answers to which weight. WEIGHTS maps a CSS font-weight to the Akt
 weight that is drawn, so `font-weight: 400` shows Akt's light 300.
