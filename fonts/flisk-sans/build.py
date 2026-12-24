@@ -13,13 +13,15 @@ import pathlib
 import sys
 
 from fontTools import subset
+from fontTools.otlLib.builder import buildStatTable
 from fontTools.ttLib import TTFont
 
 SOURCE_SHA256 = "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05"
 SOURCE_URL = "https://raw.githubusercontent.com/google/fonts/7aced4cfd9e9f5741d1fd6f497e8273fa5ea2321/ofl/akt/Akt%5Bwght%5D.ttf"
 NAME = "Flisk Sans"
-VERSION = "1.000"
+VERSION = "1.001"
 WEIGHTS = {100: 100, 200: 160, 300: 220, 400: 300, 500: 400, 600: 500, 700: 620, 800: 750, 900: 900}
+NAMES = {100: "Thin", 200: "ExtraLight", 300: "Light", 400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold", 800: "ExtraBold", 900: "Black"}
 # The same ranges Google Fonts uses, so a page downloads only the scripts it shows.
 RANGES = {
     "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2215,U+2713,U+2717,U+FEFF,U+FFFD",
@@ -69,8 +71,10 @@ def remap_weights(font):
     segments.update({-1.0: -1.0, 0.0: 0.0, 1.0: 1.0})
     font["avar"].segments["wght"] = dict(sorted(segments.items()))
     font["OS/2"].usWeightClass = round(new_default)
-    if "STAT" in font:  # its weight names no longer fit; fvar's instances carry them
-        del font["STAT"]
+    # Akt's STAT names the old scale, so it is written again. It must be there: WebKit takes a variable font without STAT for Apple's old
+    # format, where a weight is about 1.0 and not 400, and draws every weight as the thinnest one (docs/adr/0006).
+    buildStatTable(font, [{"tag": "wght", "name": "Weight", "ordering": 0, "values": [
+        {"value": css, "name": name, "flags": 2 if css == 400 else 0} for css, name in NAMES.items()]}], elidedFallbackName="Regular")
 
 
 def rename(font):
