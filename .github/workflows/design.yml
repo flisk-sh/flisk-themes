@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Build the page
         run: node docs/design/build.mjs design
-      - uses: flisk-sh/pages@c1fd27b9ab0c82f42e70dfe1e1b8ad811933b127 # v1
+      - uses: flisk-sh/pages@e8abb31331b384a853a107e166c7eccd8b5bd6d8 # main: v1.2.4 does not know the shared font stylesheet yet
         with:
           path: design
   publish:
@@ -35,7 +35,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Build the page
         run: node docs/design/build.mjs design
-      - uses: flisk-sh/pages@c1fd27b9ab0c82f42e70dfe1e1b8ad811933b127 # v1
+      - uses: flisk-sh/pages@e8abb31331b384a853a107e166c7eccd8b5bd6d8 # main: v1.2.4 does not know the shared font stylesheet yet
         with:
           path: design
           command: publish
