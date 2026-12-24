@@ -35,4 +35,4 @@ Good: one place that contributors, agents and products share, and it cannot show
 
 Bad: the look of a product still changes only when that product takes the values. Nothing here forces it.
 
-A static page for a project is a need others have too. What the Flisk Platform could do with it is in flisk-sh/platform ADR 0010 and 0011.
+A static page for a project is a need others have too. What the Flisk Platform could do with it is in flisk-sh/platform ADR 0012 and 0013.
