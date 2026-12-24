@@ -3,29 +3,52 @@
 
 @import url("fonts/flisk-sans/flisk-sans.css");
 
-/* Decided main theme: graphite */
+/* Decided main theme: meadow */
 :root {
-  --flisk-bg: #090a0b;
-  --flisk-surface: #111113;
-  --flisk-raised: #151619;
-  --flisk-ink: #ecedee;
-  --flisk-muted: rgba(255,255,255,0.55);
-  --flisk-line: rgba(255,255,255,0.09);
-  --flisk-accent: #4e7bbc;
-  --flisk-accent-ink: #97b2d8;
-  --flisk-on-accent: #04120A;
-  --flisk-hero-bg: #090a0b;
-  --flisk-hero-ink: #ecedee;
+  --flisk-bg: #f4faf6;
+  --flisk-surface: #ffffff;
+  --flisk-raised: #e6f3eb;
+  --flisk-ink: #10251f;
+  --flisk-muted: #4b6058;
+  --flisk-line: #d8e7de;
+  --flisk-accent: #10251f;
+  --flisk-accent-ink: #137a52;
+  --flisk-on-accent: #ffffff;
+  --flisk-hero-bg: #f4faf6;
+  --flisk-hero-ink: #10251f;
   --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
   --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
   --flisk-heading-weight: 450;
   --flisk-heading-tracking: -0.016em;
-  --flisk-radius: 0px;
-  --flisk-radius-control: 4px;
-  --flisk-radius-button: 4px;
+  --flisk-radius: 20px;
+  --flisk-radius-control: 16px;
+  --flisk-radius-button: 999px;
   --flisk-shadow: none;
-  color-scheme: dark;
+  color-scheme: light;
+}
+
+[data-flisk-theme="meadow"] {
+  --flisk-bg: #f4faf6;
+  --flisk-surface: #ffffff;
+  --flisk-raised: #e6f3eb;
+  --flisk-ink: #10251f;
+  --flisk-muted: #4b6058;
+  --flisk-line: #d8e7de;
+  --flisk-accent: #10251f;
+  --flisk-accent-ink: #137a52;
+  --flisk-on-accent: #ffffff;
+  --flisk-hero-bg: #f4faf6;
+  --flisk-hero-ink: #10251f;
+  --flisk-font-heading: "Flisk Sans", system-ui, sans-serif;
+  --flisk-font-body: "Flisk Sans", system-ui, sans-serif;
+  --flisk-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --flisk-heading-weight: 450;
+  --flisk-heading-tracking: -0.016em;
+  --flisk-radius: 20px;
+  --flisk-radius-control: 16px;
+  --flisk-radius-button: 999px;
+  --flisk-shadow: none;
 }
 
 [data-flisk-theme="terminal-night"] {

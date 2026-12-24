@@ -1,0 +1,42 @@
+# The design system in docs/design as a page: checked on each pull request, published on each merge (docs/adr/0004).
+name: Design
+on:
+  pull_request:
+    paths: ["docs/design/**", ".github/workflows/design.yml"]
+  push:
+    branches: [main]
+    paths: ["docs/design/**", ".github/workflows/design.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: design-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Build the page
+        run: node docs/design/build.mjs design
+      - uses: flisk-sh/pages@c1fd27b9ab0c82f42e70dfe1e1b8ad811933b127 # v1
+        with:
+          path: design
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write # says which repository this is, so there is no key
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Build the page
+        run: node docs/design/build.mjs design
+      - uses: flisk-sh/pages@c1fd27b9ab0c82f42e70dfe1e1b8ad811933b127 # v1
+        with:
+          path: design
+          command: publish
+          slug: design
