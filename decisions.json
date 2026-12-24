@@ -1,5 +1,5 @@
 {
-  "current": "graphite",
+  "current": "meadow",
   "typeface": "Flisk Sans",
   "log": [
     {
@@ -11,6 +11,11 @@
       "date": "2026-12-23",
       "typeface": "Flisk Sans",
       "note": "One font for headings and text on every site. Headlines at 450, spacing -0.016em. See docs/adr/0001."
+    },
+    {
+      "date": "2026-12-24",
+      "winner": "meadow",
+      "note": "The owner kept the look of flisk.si as the main theme. Graphite is the dark one. See docs/adr/0005."
     }
   ],
   "headingWeight": 450,

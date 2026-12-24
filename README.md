@@ -2,12 +2,15 @@
 
 One place for the look of every Flisk site: flisk.sh and every *.flisk.si product.
 
+**The design system is in [docs/design/](docs/design/README.md)**: colours, type, spacing, components and icons, with the rules for using them. See it at https://pages.flisk.si/@flisk-sh/design/. The rest of this page is about the themes that were measured to choose it.
+
 The themes here were measured from the live sites on 2026-11-14, not invented. A picker board puts two of them side by side with real screenshots. The winner stays on and meets the next one. When the chain ends, the winner becomes the main theme, and every product moves to it.
 
 ## The looks Flisk uses today
 
 | Theme | Sites | Mode | Headings / body | Corners | Main? |
 |---|---|---|---|---|---|
+| Meadow | flisk.si, control.flisk.si, flisk.sh home | light | Flisk Sans 450 | 16-28px, pill buttons | **the main theme** ([ADR 0005](docs/adr/0005-the-look-of-flisk-si-is-the-main-theme.md)) |
 | Hacker | flisk.sh, flisk.sh/docs, Helpdock, flisk.si, Run My Agents, DevEx Roadmap | dark | JetBrains Mono / Satoshi | 0-4px | yes (6 sites) |
 | Workshop | Pages, Pages publish, Citable, README Score, README Diagram, Gardener | light | system sans 850 | 10-16px | yes (6 sites) |
 | Broadsheet | Inference, Fleet, Host | light | Fraunces 800 / Satoshi, mono labels | 0px | |
@@ -27,7 +30,7 @@ The themes here were measured from the live sites on 2026-11-14, not invented. A
 | Storybook | flisk.sh option m (layout) | light | Fraunces | 6-8px | |
 | Dashboard | flisk.sh option n (layout) | dark | JetBrains Mono / Satoshi | 4px | |
 
-Looks are named by mood. The ids in `themes.json` and `data-flisk-theme` stay the same (Hacker = `terminal-night`, Workshop = `paper-tool`, Broadsheet = `editorial-ruled`, Friendly = `soft-satoshi`, Calm = `ivory`, Dreamy = `cool-glow`, Futuristic = `geist-glass`, Familiar = `system-native`, Crisp = `clean`, Corporate = `graphite`, After Hours = `midnight`, Fresh = `deep-mint`, Stealth = `graphite-green`, Heritage = `forest`, Arctic = `ice`, Bold = `launch`, Storybook = `chapters`, Dashboard = `app-shell`).
+Looks are named by mood. The ids in `themes.json` and `data-flisk-theme` stay the same (Meadow = `meadow`, Hacker = `terminal-night`, Workshop = `paper-tool`, Broadsheet = `editorial-ruled`, Friendly = `soft-satoshi`, Calm = `ivory`, Dreamy = `cool-glow`, Futuristic = `geist-glass`, Familiar = `system-native`, Crisp = `clean`, Corporate = `graphite`, After Hours = `midnight`, Fresh = `deep-mint`, Stealth = `graphite-green`, Heritage = `forest`, Arctic = `ice`, Bold = `launch`, Storybook = `chapters`, Dashboard = `app-shell`).
 
 flisk.sh redesign options (merged 2026-11-14): a (today) is part of Hacker, d (Soft) part of Friendly, b (Paper) part of Broadsheet, h (Sand) part of Workshop. Your favourites a, d and e are marked on the board. The mocks are local recolours of the live page.
 

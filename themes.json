@@ -3,6 +3,46 @@
   "note": "Every theme here was measured from live Flisk sites (scan/capture.mjs, raw numbers in scan/data). Order = how many sites use it today. The main themes are the most common ones. chat.flisk.si has 5 switchable looks (cookie chat_theme); each is listed as its own entry.",
   "themes": [
     {
+      "id": "meadow",
+      "name": "Meadow",
+      "main": true,
+      "summary": "Soft green paper, white cards, green-black ink, one green, large round corners and pill buttons.",
+      "sites": [],
+      "mode": "light",
+      "colors": {
+        "bg": "#f4faf6",
+        "surface": "#ffffff",
+        "raised": "#e6f3eb",
+        "ink": "#10251f",
+        "muted": "#4b6058",
+        "line": "#d8e7de",
+        "accent": "#10251f",
+        "accentInk": "#137a52",
+        "onAccent": "#ffffff"
+      },
+      "fonts": {
+        "heading": "Flisk Sans",
+        "body": "Flisk Sans",
+        "mono": "JetBrains Mono",
+        "headingWeight": 450
+      },
+      "shape": {
+        "radius": "20px",
+        "control": "16px",
+        "button": "999px",
+        "shadow": "none"
+      },
+      "layout": "One centred column, a big Ask box, tiles like a phone home screen, then two door cards.",
+      "signature": [
+        "pill buttons",
+        "ring instead of a border",
+        "green light behind the first screen"
+      ],
+      "merged": [
+        "Measured from flisk.si on 2026-12-24, after the scan above. control.flisk.si and the English home page of flisk.sh have it too. No screenshot on the board yet."
+      ]
+    },
+    {
       "id": "terminal-night",
       "name": "Hacker",
       "main": true,
