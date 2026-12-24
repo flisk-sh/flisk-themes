@@ -2,10 +2,10 @@
 name: Design
 on:
   pull_request:
-    paths: ["docs/design/**", ".github/workflows/design.yml"]
+    paths: ["docs/design/**", ".github/workflows/flisk-pages.yml"]
   push:
     branches: [main]
-    paths: ["docs/design/**", ".github/workflows/design.yml"]
+    paths: ["docs/design/**", ".github/workflows/flisk-pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
