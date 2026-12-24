@@ -18,7 +18,7 @@ The first design system of Flisk was made in a private Claude artifact. That had
 1. **The files here are the design system.** Everything else, the page and any Claude artifact, is made from them.
 2. **Icons are not kept by hand.** flisk-emoji delivers them into `docs/design/icons/` like to any product.
 3. **A pull request changes it.** The same review and checks as code.
-4. **Flisk Pages shows it.** `.github/workflows/design.yml` builds one static page and publishes it on every merge. The job proves which repository it is, so there is no key.
+4. **Flisk Pages shows it.** `.github/workflows/flisk-pages.yml` builds one static page and publishes it on every merge. The job proves which repository it is, so there is no key.
 5. **Agents start here.** `AGENTS.md` sends them to `docs/design/README.md`, not to a product's code.
 
 ## Considered options
