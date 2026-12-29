@@ -29,6 +29,10 @@ export const fliskTheme = defineTheme({
     '--color-background-popover': ['#ffffff', '#1d1e22'],
     '--color-background-muted': ['#f2f1ea', '#222327'],
     '--color-background-inverted': ['#1b1b17', '#ecedee'],
+    // An off switch is drawn with this. Butter's dark one is cream, which reads as on.
+    '--color-background-gray': ['#f0edd4', '#3a3b40'],
+    '--color-text-gray': ['#4a4732', '#dcdde0'],
+    '--color-icon-gray': ['#4a4732', '#dcdde0'],
     '--color-neutral': ['#1b1b170f', '#ffffff17'],
     '--color-overlay-hover': ['#1b1b170d', '#ffffff0d'],
     '--color-overlay-pressed': ['#1b1b171a', '#ffffff1a'],
@@ -46,6 +50,8 @@ export const fliskTheme = defineTheme({
   },
   components: {
     button: { base: { borderRadius: 'var(--radius-full)' } },
+    // Butter's empty part of a bar is brown in the dark.
+    'progress-bar-track': { base: { backgroundColor: 'light-dark(#e5e3d4, #2b2c31)' } },
     // Butter fills a whole banner with a loud colour. A quiet tint says the same.
     banner: {
       'status:info': { '--color-info-muted': 'light-dark(#e6edff, #16213f)', '--color-on-info-muted': 'light-dark(#10275e, #c9d8ff)' },
