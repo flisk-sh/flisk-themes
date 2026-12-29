@@ -92,8 +92,8 @@ export const fliskTheme = {
     "--_astryx-pre-tempo-duration-slow": "700ms",
     "--_astryx-pre-tempo-duration-slow-max": "935ms",
     "--_astryx-motion-tempo": "1",
-    "--font-family-body": "Outfit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
-    "--font-family-heading": "Outfit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+    "--font-family-body": "\"Flisk Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "--font-family-heading": "\"Flisk Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
     "--font-family-code": "\"JetBrains Mono\", \"SF Mono\", Monaco, Consolas, monospace",
     "--color-syntax-keyword": "light-dark(#52237b, #ddb9f6)",
     "--color-syntax-string": "light-dark(#004a05, #a8d4a6)",
@@ -302,17 +302,17 @@ export const fliskTheme = {
         "lineHeight": "var(--text-supporting-leading)"
       },
       "type:display-1": {
-        "fontFamily": "Sarina, \"Brush Script MT\", \"Snell Roundhand\", cursive",
+        "fontFamily": "var(--font-family-heading)",
         "fontSize": "var(--text-display-1-size)",
         "lineHeight": "var(--text-display-1-leading)"
       },
       "type:display-2": {
-        "fontFamily": "Sarina, \"Brush Script MT\", \"Snell Roundhand\", cursive",
+        "fontFamily": "var(--font-family-heading)",
         "fontSize": "var(--text-display-2-size)",
         "lineHeight": "var(--text-display-2-leading)"
       },
       "type:display-3": {
-        "fontFamily": "Sarina, \"Brush Script MT\", \"Snell Roundhand\", cursive",
+        "fontFamily": "var(--font-family-heading)",
         "fontSize": "var(--text-display-3-size)",
         "lineHeight": "var(--text-display-3-leading)"
       }
@@ -364,21 +364,21 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "top-nav-heading": {
       "base": {
-        "color": "light-dark(#225bff, #fdee8c)",
-        "--color-text-primary": "light-dark(#225bff, #fdee8c)"
+        "color": "light-dark(#225bff, #8fb0ff)",
+        "--color-text-primary": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "top-nav-item": {
       "base": {
-        "color": "light-dark(#225bff, #fdee8ccc)"
+        "color": "light-dark(#225bff, #8fb0ffcc)"
       },
       "selected": {
-        "color": "light-dark(#194ce8, #fdee8c)",
+        "color": "light-dark(#194ce8, #8fb0ff)",
         "backgroundColor": "transparent",
         ":hover": {
           "backgroundColor": "var(--color-overlay-hover)"
@@ -397,14 +397,14 @@ export const fliskTheme = {
         "backgroundColor": "transparent",
         "borderWidth": "1.5px",
         "borderStyle": "solid",
-        "borderColor": "light-dark(#225bff, #fdee8c)",
-        "color": "light-dark(#225bff, #fdee8c)",
+        "borderColor": "light-dark(#225bff, #8fb0ff)",
+        "color": "light-dark(#225bff, #8fb0ff)",
         ":hover": {
-          "backgroundColor": "light-dark(#225bff14, #fdee8c14)"
+          "backgroundColor": "light-dark(#225bff14, #8fb0ff14)"
         }
       },
       "variant:ghost": {
-        "color": "light-dark(#225bff, #fdee8c)"
+        "color": "light-dark(#225bff, #8fb0ff)"
       },
       "variant:destructive": {
         "backgroundColor": "light-dark(#ffd9cf, #ffb09b)",
@@ -530,12 +530,12 @@ export const fliskTheme = {
       "variant:muted": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       },
       "variant:default": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "section": {
@@ -545,12 +545,12 @@ export const fliskTheme = {
       "variant:section": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       },
       "variant:muted": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "progress-bar-track": {
@@ -604,7 +604,7 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
         "paddingBlock": "var(--spacing-2)",
         "paddingInline": "var(--spacing-3)"
       },
@@ -625,7 +625,7 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
         "paddingBlock": "var(--spacing-2)",
         "paddingInline": "var(--spacing-3)"
       },
@@ -646,7 +646,7 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
         "paddingBlock": "var(--spacing-2)",
         "paddingInline": "var(--spacing-3)"
       },
@@ -667,7 +667,7 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
         "paddingBlock": "var(--spacing-2)",
         "paddingInline": "var(--spacing-3)"
       },
@@ -688,7 +688,7 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
         "paddingBlock": "var(--spacing-2)",
         "paddingInline": "var(--spacing-3)"
       },
@@ -727,17 +727,17 @@ export const fliskTheme = {
           "backgroundColor": "transparent",
           "borderWidth": "1.5px",
           "borderStyle": "solid",
-          "borderColor": "light-dark(#225bff, #fdee8c)",
-          "color": "light-dark(#225bff, #fdee8c)"
+          "borderColor": "light-dark(#225bff, #8fb0ff)",
+          "color": "light-dark(#225bff, #8fb0ff)"
         },
         ":hover:not([data-disabled], [data-readonly], .astryx-input-group *)": {
-          "backgroundColor": "light-dark(#225bff14, #fdee8c14)"
+          "backgroundColor": "light-dark(#225bff14, #8fb0ff14)"
         }
       },
       "variant:input": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "multi-selector": {
@@ -762,17 +762,17 @@ export const fliskTheme = {
           "backgroundColor": "transparent",
           "borderWidth": "1.5px",
           "borderStyle": "solid",
-          "borderColor": "light-dark(#225bff, #fdee8c)",
-          "color": "light-dark(#225bff, #fdee8c)"
+          "borderColor": "light-dark(#225bff, #8fb0ff)",
+          "color": "light-dark(#225bff, #8fb0ff)"
         },
         ":hover:not([data-disabled], [data-readonly], .astryx-input-group *)": {
-          "backgroundColor": "light-dark(#225bff14, #fdee8c14)"
+          "backgroundColor": "light-dark(#225bff14, #8fb0ff14)"
         }
       },
       "variant:input": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "complex-selector": {
@@ -780,10 +780,10 @@ export const fliskTheme = {
         "backgroundColor": "transparent",
         "borderWidth": "1.5px",
         "borderStyle": "solid",
-        "borderColor": "light-dark(#225bff, #fdee8c)",
-        "color": "light-dark(#225bff, #fdee8c)",
+        "borderColor": "light-dark(#225bff, #8fb0ff)",
+        "color": "light-dark(#225bff, #8fb0ff)",
         ":hover:not(:has(> :is(:disabled, [aria-disabled=\"true\"])))": {
-          "backgroundColor": "light-dark(#225bff14, #fdee8c14)"
+          "backgroundColor": "light-dark(#225bff14, #8fb0ff14)"
         }
       }
     },
@@ -791,7 +791,7 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
         "paddingBlock": "var(--spacing-2)",
         "paddingInline": "var(--spacing-3)"
       },
@@ -812,7 +812,7 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
         "paddingBlock": "var(--spacing-2)",
         "paddingInline": "var(--spacing-3)"
       },
@@ -833,99 +833,99 @@ export const fliskTheme = {
       "variant:default": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       },
       "variant:muted": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "selectable-card": {
       "variant:default": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       },
       "variant:muted": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "app-shell": {
       "variant:surface": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       },
       "variant:section": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "app-shell-header": {
       "variant:surface": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "app-shell-sidenav": {
       "variant:surface": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "layout-panel": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "layout-content": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "code": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "avatar": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "avatar-group-overflow": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "segmented-control-item": {
       "selected": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "step-indicator": {
       "progress:not-started": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "table-row": {
@@ -933,7 +933,7 @@ export const fliskTheme = {
         ":nth-child(even of :not([data-expansion-panel]))": {
           "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
           "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-          "--color-text-accent": "light-dark(#225bff, #fdee8c)",
+          "--color-text-accent": "light-dark(#225bff, #8fb0ff)",
           "color": "var(--color-text-primary)"
         }
       }
@@ -942,112 +942,112 @@ export const fliskTheme = {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "input-group-text": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "date-range-input": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "date-time-input-date-segment": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "date-time-input-time-segment": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "selector-popup": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "multi-selector-popup": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "dropdown-menu": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "dropdown-menu-radio": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "context-menu": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "popover": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "hover-card": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "dialog": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "drawer": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "bottom-sheet": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     },
     "chat-composer-drawer": {
       "base": {
         "--color-text-primary": "light-dark(#1d1c11, #f3f2e2)",
         "--color-text-secondary": "light-dark(#605f52, #adac9e)",
-        "--color-text-accent": "light-dark(#225bff, #fdee8c)"
+        "--color-text-accent": "light-dark(#225bff, #8fb0ff)"
       }
     }
   },
@@ -1101,12 +1101,12 @@ export const fliskTheme = {
         "ratio": 1.25
       },
       "body": {
-        "family": "Outfit",
-        "fallbacks": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+        "family": "Flisk Sans",
+        "fallbacks": "system-ui, -apple-system, \"Segoe UI\", sans-serif"
       },
       "heading": {
-        "family": "Outfit",
-        "fallbacks": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "family": "Flisk Sans",
+        "fallbacks": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
         "weights": {
           "3": "bold",
           "4": "bold"

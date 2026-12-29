@@ -174,8 +174,8 @@
     --_astryx-pre-tempo-duration-slow: 700ms;
     --_astryx-pre-tempo-duration-slow-max: 935ms;
     --_astryx-motion-tempo: 1;
-    --font-family-body: Outfit, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --font-family-heading: Outfit, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-family-body: "Flisk Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-family-heading: "Flisk Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-family-code: "JetBrains Mono", "SF Mono", Monaco, Consolas, monospace;
     --color-syntax-keyword: light-dark(#52237b, #ddb9f6);
     --color-syntax-string: light-dark(#004a05, #a8d4a6);
@@ -409,19 +409,19 @@
   }
 
   .astryx-text[data-type="display-1"] {
-    font-family: Sarina, "Brush Script MT", "Snell Roundhand", cursive;
+    font-family: var(--font-family-heading);
     font-size: var(--text-display-1-size);
     line-height: var(--text-display-1-leading);
   }
 
   .astryx-text[data-type="display-2"] {
-    font-family: Sarina, "Brush Script MT", "Snell Roundhand", cursive;
+    font-family: var(--font-family-heading);
     font-size: var(--text-display-2-size);
     line-height: var(--text-display-2-leading);
   }
 
   .astryx-text[data-type="display-3"] {
-    font-family: Sarina, "Brush Script MT", "Snell Roundhand", cursive;
+    font-family: var(--font-family-heading);
     font-size: var(--text-display-3-size);
     line-height: var(--text-display-3-leading);
   }
@@ -473,20 +473,20 @@
   .astryx-file-input {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-top-nav-heading {
-    color: light-dark(#225bff, #fdee8c);
-    --color-text-primary: light-dark(#225bff, #fdee8c);
+    color: light-dark(#225bff, #8fb0ff);
+    --color-text-primary: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-top-nav-item {
-    color: light-dark(#225bff, #fdee8ccc);
+    color: light-dark(#225bff, #8fb0ffcc);
   }
 
   .astryx-top-nav-item[data-selected="selected"] {
-    color: light-dark(#194ce8, #fdee8c);
+    color: light-dark(#194ce8, #8fb0ff);
     background-color: transparent;
   }
 
@@ -518,18 +518,18 @@
     background-color: transparent;
     border-width: 1.5px;
     border-style: solid;
-    border-color: light-dark(#225bff, #fdee8c);
-    color: light-dark(#225bff, #fdee8c);
+    border-color: light-dark(#225bff, #8fb0ff);
+    color: light-dark(#225bff, #8fb0ff);
   }
 
   @media (hover: hover) {
   .astryx-button[data-variant="secondary"]:hover:where(:not(:disabled,[aria-disabled="true"])) {
-    background-color: light-dark(#225bff14, #fdee8c14);
+    background-color: light-dark(#225bff14, #8fb0ff14);
   }
   }
 
   .astryx-button[data-variant="ghost"] {
-    color: light-dark(#225bff, #fdee8c);
+    color: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-button[data-variant="destructive"] {
@@ -685,13 +685,13 @@
   .astryx-card[data-variant="muted"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-card[data-variant="default"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-section {
@@ -701,13 +701,13 @@
   .astryx-section[data-variant="section"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-section[data-variant="muted"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-progress-bar-track {
@@ -764,7 +764,7 @@
   .astryx-text-input {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     padding-block: var(--spacing-2);
     padding-inline: var(--spacing-3);
   }
@@ -787,7 +787,7 @@
   .astryx-text-area {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     padding-block: var(--spacing-2);
     --_textarea-inline-padding: var(--spacing-3);
   }
@@ -810,7 +810,7 @@
   .astryx-number-input {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     --astryx-number-input-padding-inline: var(--spacing-3);
     --astryx-number-input-padding-block-start: var(--spacing-2);
     --astryx-number-input-padding-block-end: var(--spacing-2);
@@ -834,7 +834,7 @@
   .astryx-date-input {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     padding-block: var(--spacing-2);
     padding-inline: var(--spacing-3);
   }
@@ -857,7 +857,7 @@
   .astryx-time-input {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     padding-block: var(--spacing-2);
     padding-inline: var(--spacing-3);
   }
@@ -901,20 +901,20 @@
     background-color: transparent;
     border-width: 1.5px;
     border-style: solid;
-    border-color: light-dark(#225bff, #fdee8c);
-    color: light-dark(#225bff, #fdee8c);
+    border-color: light-dark(#225bff, #8fb0ff);
+    color: light-dark(#225bff, #8fb0ff);
   }
 
   @media (hover: hover) {
   .astryx-selector[data-variant="secondary"]:hover:not([data-disabled], [data-readonly], .astryx-input-group *):where(:not(:disabled,[aria-disabled="true"])) {
-    background-color: light-dark(#225bff14, #fdee8c14);
+    background-color: light-dark(#225bff14, #8fb0ff14);
   }
   }
 
   .astryx-selector[data-variant="input"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-multi-selector {
@@ -941,40 +941,40 @@
     background-color: transparent;
     border-width: 1.5px;
     border-style: solid;
-    border-color: light-dark(#225bff, #fdee8c);
-    color: light-dark(#225bff, #fdee8c);
+    border-color: light-dark(#225bff, #8fb0ff);
+    color: light-dark(#225bff, #8fb0ff);
   }
 
   @media (hover: hover) {
   .astryx-multi-selector[data-variant="secondary"]:hover:not([data-disabled], [data-readonly], .astryx-input-group *):where(:not(:disabled,[aria-disabled="true"])) {
-    background-color: light-dark(#225bff14, #fdee8c14);
+    background-color: light-dark(#225bff14, #8fb0ff14);
   }
   }
 
   .astryx-multi-selector[data-variant="input"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-complex-selector[data-variant="secondary"] {
     background-color: transparent;
     border-width: 1.5px;
     border-style: solid;
-    border-color: light-dark(#225bff, #fdee8c);
-    color: light-dark(#225bff, #fdee8c);
+    border-color: light-dark(#225bff, #8fb0ff);
+    color: light-dark(#225bff, #8fb0ff);
   }
 
   @media (hover: hover) {
   .astryx-complex-selector[data-variant="secondary"]:hover:not(:has(> :is(:disabled, [aria-disabled="true"]))) {
-    background-color: light-dark(#225bff14, #fdee8c14);
+    background-color: light-dark(#225bff14, #8fb0ff14);
   }
   }
 
   .astryx-typeahead {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     padding-block: var(--spacing-2);
     padding-inline: var(--spacing-3);
   }
@@ -997,7 +997,7 @@
   .astryx-tokenizer {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     padding-block: var(--spacing-2);
     padding-inline: var(--spacing-3);
   }
@@ -1020,194 +1020,194 @@
   .astryx-clickable-card[data-variant="default"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-clickable-card[data-variant="muted"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-selectable-card[data-variant="default"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-selectable-card[data-variant="muted"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-app-shell[data-variant="surface"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-app-shell[data-variant="section"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-app-shell-header[data-variant="surface"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-app-shell-sidenav[data-variant="surface"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-layout-panel {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-layout-content {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-code {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-avatar {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-avatar-group-overflow {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-segmented-control-item[data-selected="selected"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-step-indicator[data-progress="not-started"] {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-table-row[data-striped="striped"]:nth-child(even of :not([data-expansion-panel])) {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
     color: var(--color-text-primary);
   }
 
   .astryx-banner-content {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-input-group-text {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-date-range-input {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-date-time-input-date-segment {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-date-time-input-time-segment {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-selector-popup {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-multi-selector-popup {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-dropdown-menu {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-dropdown-menu-radio {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-context-menu {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-popover {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-hover-card {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-dialog {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-drawer {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-bottom-sheet {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-chat-composer-drawer {
     --color-text-primary: light-dark(#1d1c11, #f3f2e2);
     --color-text-secondary: light-dark(#605f52, #adac9e);
-    --color-text-accent: light-dark(#225bff, #fdee8c);
+    --color-text-accent: light-dark(#225bff, #8fb0ff);
   }
 
   .astryx-text[data-color="primary"] { color: var(--color-text-primary); }
@@ -1336,8 +1336,8 @@
     --text-display-3-size: var(--font-size-3xl);
     --text-display-3-weight: var(--font-weight-normal);
     --text-display-3-leading: 1.2222;
-    --font-family-body: Outfit, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --font-family-heading: Outfit, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-family-body: "Flisk Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-family-heading: "Flisk Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-family-code: "JetBrains Mono", "SF Mono", Monaco, Consolas, monospace;
   }
   }

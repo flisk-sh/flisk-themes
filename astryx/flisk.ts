@@ -8,9 +8,13 @@ const BLUE: [string, string] = ['#1f57ff', '#8fb0ff'];
 const INK: [string, string] = ['#1b1b17', '#ecedee'];
 const SOFT: [string, string] = ['#5f5e55', '#a4a6ab'];
 
+const SANS = { family: 'Flisk Sans', fallbacks: 'system-ui, -apple-system, "Segoe UI", sans-serif' };
+
 export const fliskTheme = defineTheme({
   name: 'flisk',
   extends: butterTheme,
+  // The one typeface (docs/adr/0001). The page links its stylesheet.
+  typography: { body: SANS, heading: SANS },
   tokens: {
     '--color-accent': BLUE,
     '--color-accent-muted': ['#1f57ff26', '#8fb0ff33'],
