@@ -49,7 +49,11 @@ export const fliskTheme = defineTheme({
     '--radius-container': '1.25rem',
   },
   components: {
-    button: { base: { borderRadius: 'var(--radius-full)' } },
+    // Butter's wide buttons with a thick line push the words of a menu out of one line.
+    button: {
+      base: { borderRadius: 'var(--radius-full)', paddingInline: 'var(--spacing-3)' },
+      'variant:secondary': { borderWidth: '1px', paddingInline: 'calc(var(--spacing-3) - 1px)' },
+    },
     // Butter's empty part of a bar is brown in the dark.
     'progress-bar-track': { base: { backgroundColor: 'light-dark(#e5e3d4, #2b2c31)' } },
     // Butter fills a whole banner with a loud colour. A quiet tint says the same.
