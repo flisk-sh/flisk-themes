@@ -2,6 +2,8 @@
 
 One place for the look of every Flisk site: flisk.sh and every *.flisk.si product.
 
+**Portals made of Astryx** use the theme in [astryx/](astryx/flisk.ts) ([ADR 0007](docs/adr/0007-flisk-has-an-astryx-theme.md)).
+
 **The design system is in [docs/design/](docs/design/README.md)**: colours, type, spacing, components and icons, with the rules for using them. See it at https://pages.flisk.si/@flisk-sh/design/. The rest of this page is about the themes that were measured to choose it.
 
 The themes here were measured from the live sites on 2026-11-14, not invented. A picker board puts two of them side by side with real screenshots. The winner stays on and meets the next one. When the chain ends, the winner becomes the main theme, and every product moves to it.
