@@ -49,7 +49,7 @@ export function page() {
   const parts = readdirSync(join(here, 'components'), { withFileTypes: true }).filter((d) => d.isDirectory() && d.name !== 'Cover').map((d) => d.name);
   const preview = (name) => /<body>([\s\S]*)<\/body>/.exec(read(`components/${name}/preview.html`))[1].replaceAll('../../icons/', 'icons/').replaceAll('href="#"', 'href="#components"');
   const icons = readdirSync(join(here, 'icons')).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4));
-  const portals = readdirSync(join(here, 'portals')).filter((f) => f.endsWith('.jpg')).sort();
+  const portals = readdirSync(join(here, 'portals')).filter((f) => f.endsWith('.jpg')).sort((a, b) => (String(a) < String(b) ? -1 : String(a) > String(b) ? 1 : 0));
   const swatch = (x) => `<li><span class="sw" style="background:var(--${x.name})"></span><b>${x.name}</b>${themes.map(({ id }) => `<code>${esc(x.value[id] ?? '')}</code>`).join('')}<small>${esc(x.usage)}</small></li>`;
   const css = `${tokensCss(t)}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
