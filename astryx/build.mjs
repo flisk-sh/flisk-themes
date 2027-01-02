@@ -13,7 +13,7 @@ if (out.includes('butterTheme')) throw new Error('flisk.js still asks for Butter
 const OWN = { '#225bff': '#137a52', '#194ce8': '#137a52', '#8fb0ff': '#97b2d8', '#1d1c11': '#10251f', '#605f52': '#4b6058', '#f3f2e2': '#ecedee', '#adac9e': '#a4a6ab' };
 const ours = (text) => text
   .split('\n')
-  .map((line) => (/--color-(text-)?info:/.test(line) ? line : line
+  .map((line) => (/--color-(text-)?info"?:/.test(line) ? line : line
     .replace(/(light-dark\([^()]*?, )#fdee8c/gi, '$1#97b2d8')
     .replace(new RegExp(Object.keys(OWN).join('|'), 'gi'), (hex) => OWN[hex.toLowerCase()])))
   .join('\n');
