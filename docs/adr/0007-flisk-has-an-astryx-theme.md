@@ -8,7 +8,7 @@ The portals (Partners, Platform, Business and others) are made of [Astryx](https
 
 ## Decision
 
-`astryx/flisk.ts` is that theme. It extends Butter and changes: blue for actions in light and dark, Graphite surfaces in the dark in place of Butter's brown, pill buttons, larger card corners, and quiet banner tints. The typeface stays Flisk Sans (ADR 1).
+`astryx/flisk.ts` is that theme. It extends Butter and changes: the design page's colours (green paper, ink buttons, a green accent; since 2027-01-02, the owner's choice over Butter's blue), Graphite surfaces in the dark in place of Butter's brown, pill buttons, larger card corners, and quiet banner tints. The typeface stays Flisk Sans (ADR 1).
 
 `cd astryx && bun install && bun run build` writes `flisk.css` and `flisk.js`. flisk-sh/portal-template keeps a copy in `kit/`, which reaches every portal.
 
