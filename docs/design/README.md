@@ -6,6 +6,7 @@ See it: **https://pages.flisk.si/@flisk-sh/design/**. Change it here, with a pul
 |---|---|
 | [tokens.json](tokens.json) | Colours for both themes, type, spacing, corners, shadows |
 | [components/](components) | One folder for each part: how to use it, and a preview. `bundle.css` has the styles |
+| [portals/](portals) | How the signed-in sites look: their Astryx theme, with pictures |
 | [icons/](icons) | Every product icon. Delivered by flisk-sh/flisk-emoji: never edit or add one here |
 
 **Building something for Flisk, by hand or with an agent?** Read this page, take values from `tokens.json`, and take icons from `icons/` or from [flisk-emoji](https://github.com/flisk-sh/flisk-emoji). Do not copy an icon, a colour or a font out of a product: products can be behind.
@@ -78,6 +79,6 @@ Graphite is the dark theme. The dark previews are these components in Graphite c
 
 ## Not included
 
-Chat's React screens use `@astryxdesign/core` 0.7.17 with `theme-neutral`; that library's components and tokens are not copied, and neither is the model-facing kit in `src/kit.js`. The shared bar and footer (`bar.js`, `footer.js`) are not rebuilt. Components here are plain HTML and `bundle.css` classes, written from the source CSS.
+The portals' Astryx theme is shown under [portals/](portals), not as parts here. Chat's React screens use `@astryxdesign/core` 0.7.17 with `theme-neutral`; that library's components and tokens are not copied, and neither is the model-facing kit in `src/kit.js`. The shared bar and footer (`bar.js`, `footer.js`) are not rebuilt. Components here are plain HTML and `bundle.css` classes, written from the source CSS.
 
 Fonts are not copied. Link `https://flisk.si/assets/fonts/flisk-sans.css?v=2` (flisk-themes ADR 0001).

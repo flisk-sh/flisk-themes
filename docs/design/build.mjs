@@ -49,6 +49,7 @@ export function page() {
   const parts = readdirSync(join(here, 'components'), { withFileTypes: true }).filter((d) => d.isDirectory() && d.name !== 'Cover').map((d) => d.name);
   const preview = (name) => /<body>([\s\S]*)<\/body>/.exec(read(`components/${name}/preview.html`))[1].replaceAll('../../icons/', 'icons/').replaceAll('href="#"', 'href="#components"');
   const icons = readdirSync(join(here, 'icons')).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4));
+  const portals = readdirSync(join(here, 'portals')).filter((f) => f.endsWith('.jpg')).sort();
   const swatch = (x) => `<li><span class="sw" style="background:var(--${x.name})"></span><b>${x.name}</b>${themes.map(({ id }) => `<code>${esc(x.value[id] ?? '')}</code>`).join('')}<small>${esc(x.usage)}</small></li>`;
   const css = `${tokensCss(t)}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -66,6 +67,7 @@ code{font:400 .875em var(--font-mono);overflow-wrap:anywhere}.ds a:not([class]){
 .type p{margin:0 0 1.5rem;overflow-wrap:anywhere}.type small{display:block;color:var(--soft);font:400 .8125rem/1.5 var(--font-mono);letter-spacing:0}
 .part{margin:0 0 2.5rem}.part h3{font-size:1.25rem}.part>p{max-width:44rem;margin:.5rem 0 1rem;color:var(--soft)}
 .icons{grid-template-columns:repeat(auto-fill,minmax(6.5rem,1fr));text-align:center;font-size:.8125rem}.icons img{display:block;margin:0 auto .4rem}
+.shots{grid-template-columns:repeat(auto-fill,minmax(min(30rem,100%),1fr))}.shots img{display:block;width:100%;height:auto;margin-bottom:.4rem;border-radius:var(--radius-md);box-shadow:0 0 0 1px var(--line)}
 .box{background:var(--accent);height:1rem;max-width:100%}.corner{height:4rem;background:var(--tint);box-shadow:inset 0 0 0 1px var(--line);margin-bottom:.5rem}`;
   return { icons, css, html: `<!doctype html>
 <html lang="en" data-theme="${themes[0].id}">
@@ -80,7 +82,7 @@ code{font:400 .875em var(--font-mono);overflow-wrap:anywhere}.ds a:not([class]){
 <link rel="stylesheet" href="page.css">
 </head>
 <body class="ds">
-<header><b>Flisk design</b><a href="#colours">Colours</a><a href="#type">Type</a><a href="#shape">Shape</a><a href="#components">Components</a><a href="#icons">Icons</a><a href="${REPO}README.md">Source</a><button type="button" id="theme">Dark</button></header>
+<header><b>Flisk design</b><a href="#colours">Colours</a><a href="#type">Type</a><a href="#shape">Shape</a><a href="#components">Components</a><a href="#portals">Portals</a><a href="#icons">Icons</a><a href="${REPO}README.md">Source</a><button type="button" id="theme">Dark</button></header>
 <main>
 <section class="intro">${markdown(title)}</section>
 <section id="colours"><h2>Colours</h2><ul class="grid">${t.color.tokens.map(swatch).join('')}</ul></section>
@@ -88,6 +90,7 @@ code{font:400 .875em var(--font-mono);overflow-wrap:anywhere}.ds a:not([class]){
 <section id="shape"><h2>Shape</h2><ul class="grid">${t.radius.tokens.map((x) => `<li><span class="corner" style="display:block;border-radius:var(--${x.name})"></span><b>${x.name}</b><code>${x.value}</code><small>${esc(x.usage)}</small></li>`).join('')}</ul>
 <ul class="grid" style="margin-top:2rem">${t.spacing.tokens.filter((x) => x.name !== 'content-max').map((x) => `<li><span class="box" style="display:block;width:${x.value}"></span><b>${x.name}</b><code>${x.value}</code><small>${esc(x.usage)}</small></li>`).join('')}</ul></section>
 <section id="components"><h2>Components</h2>${parts.map((name) => `<div class="part"><h3>${name}</h3>${markdown(read(`components/${name}/README.md`))}<div class="show">${preview(name)}</div></div>`).join('')}</section>
+<section id="portals"><h2>Portals</h2><div class="book">${markdown(read('portals/README.md'))}</div><ul class="grid shots">${portals.map((f) => `<li><a href="portals/${f}"><img src="portals/${f}" width="1280" height="800" alt="${f.slice(0, -4).replace('-', ', ')}" loading="lazy"></a>${f.slice(0, -4).replace('-', ', ')}</li>`).join('')}</ul></section>
 <section id="icons"><h2>Icons</h2><p>Delivered by <a href="https://github.com/flisk-sh/flisk-emoji">flisk-emoji</a>, the only source of product icons.</p><ul class="grid icons">${icons.map((n) => `<li><img src="icons/${n}.svg" width="56" height="56" alt="" loading="lazy">${n}</li>`).join('')}</ul></section>
 <section class="book">${markdown(body.join('\n'))}</section>
 </main>
@@ -112,5 +115,6 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   cpSync(join(here, 'components/bundle.css'), join(out, 'bundle.css'));
   cpSync(join(here, 'tokens.json'), join(out, 'tokens.json'));
   cpSync(join(here, 'icons'), join(out, 'icons'), { recursive: true });
+  cpSync(join(here, 'portals'), join(out, 'portals'), { recursive: true, filter: (f) => !f.endsWith('.md') });
   console.log(`built in ${out}`);
 }
